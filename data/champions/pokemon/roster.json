@@ -1,18 +1,5 @@
 [
   {
-    "name": "Mega Venusaur",
-    "dexNumber": 3,
-    "types": [
-      "Grass",
-      "Poison"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Thick Fat"
-    },
-    "championsVerified": true
-  },
-  {
     "name": "Venusaur",
     "dexNumber": 3,
     "types": [
@@ -24,7 +11,9 @@
       "0": "Overgrow",
       "H": "Chlorophyll"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Charizard",
@@ -38,33 +27,9 @@
       "0": "Blaze",
       "H": "Solar Power"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Charizard X",
-    "dexNumber": 6,
-    "types": [
-      "Fire",
-      "Dragon"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Tough Claws"
-    },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Charizard Y",
-    "dexNumber": 6,
-    "types": [
-      "Fire",
-      "Flying"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Drought"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Blastoise",
@@ -77,19 +42,9 @@
       "0": "Torrent",
       "H": "Rain Dish"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Blastoise",
-    "dexNumber": 9,
-    "types": [
-      "Water"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Mega Launcher"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Beedrill",
@@ -103,33 +58,9 @@
       "0": "Swarm",
       "H": "Sniper"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Beedrill",
-    "dexNumber": 15,
-    "types": [
-      "Bug",
-      "Poison"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Adaptability"
-    },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Pidgeot",
-    "dexNumber": 18,
-    "types": [
-      "Normal",
-      "Flying"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "No Guard"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Pidgeot",
@@ -144,7 +75,9 @@
       "1": "Tangled Feet",
       "H": "Big Pecks"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Arbok",
@@ -158,7 +91,9 @@
       "1": "Shed Skin",
       "H": "Unnerve"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Pikachu",
@@ -171,20 +106,9 @@
       "0": "Static",
       "H": "Lightning Rod"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Alolan Raichu",
-    "dexNumber": 26,
-    "types": [
-      "Electric",
-      "Psychic"
-    ],
-    "form": "Regional",
-    "abilities": {
-      "0": "Surge Surfer"
-    },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Raichu",
@@ -197,7 +121,24 @@
       "0": "Static",
       "H": "Lightning Rod"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Alolan Raichu",
+    "dexNumber": 26,
+    "types": [
+      "Electric",
+      "Psychic"
+    ],
+    "form": "Regional",
+    "abilities": {
+      "0": "Surge Surfer"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Clefable",
@@ -211,20 +152,24 @@
       "1": "Magic Guard",
       "H": "Unaware"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Mega Clefable",
-    "dexNumber": 36,
+    "name": "Ninetales",
+    "dexNumber": 38,
     "types": [
-      "Fairy",
-      "Flying"
+      "Fire"
     ],
-    "form": "Mega",
+    "form": "Base",
     "abilities": {
-      "0": "Magic Bounce"
+      "0": "Flash Fire",
+      "H": "Drought"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Alolan Ninetales",
@@ -238,20 +183,74 @@
       "0": "Snow Cloak",
       "H": "Snow Warning"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Ninetales",
-    "dexNumber": 38,
+    "name": "Wigglytuff",
+    "dexNumber": 40,
     "types": [
-      "Fire"
+      "Normal",
+      "Fairy"
     ],
     "form": "Base",
     "abilities": {
-      "0": "Flash Fire",
-      "H": "Drought"
+      "0": "Cute Charm",
+      "1": "Competitive",
+      "H": "Frisk"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Vileplume",
+    "dexNumber": 45,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Chlorophyll",
+      "H": "Effect Spore"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Persian",
+    "dexNumber": 53,
+    "types": [
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Limber",
+      "1": "Technician",
+      "H": "Unnerve"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Alolan Persian",
+    "dexNumber": 53,
+    "types": [
+      "Dark"
+    ],
+    "form": "Regional",
+    "abilities": {
+      "0": "Fur Coat",
+      "1": "Technician",
+      "H": "Rattled"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Arcanine",
@@ -265,7 +264,9 @@
       "1": "Flash Fire",
       "H": "Justified"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hisuian Arcanine",
@@ -280,7 +281,9 @@
       "1": "Flash Fire",
       "H": "Rock Head"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Alakazam",
@@ -294,19 +297,9 @@
       "1": "Inner Focus",
       "H": "Magic Guard"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Alakazam",
-    "dexNumber": 65,
-    "types": [
-      "Psychic"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Trace"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Machamp",
@@ -320,20 +313,9 @@
       "1": "No Guard",
       "H": "Steadfast"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Victreebel",
-    "dexNumber": 71,
-    "types": [
-      "Grass",
-      "Poison"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Innards Out"
-    },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Victreebel",
@@ -347,35 +329,9 @@
       "0": "Chlorophyll",
       "H": "Gluttony"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Galarian Slowbro",
-    "dexNumber": 80,
-    "types": [
-      "Poison",
-      "Psychic"
-    ],
-    "form": "Regional",
-    "abilities": {
-      "0": "Quick Draw",
-      "1": "Own Tempo",
-      "H": "Regenerator"
-    },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Slowbro",
-    "dexNumber": 80,
-    "types": [
-      "Water",
-      "Psychic"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Shell Armor"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Slowbro",
@@ -390,7 +346,43 @@
       "1": "Own Tempo",
       "H": "Regenerator"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Galarian Slowbro",
+    "dexNumber": 80,
+    "types": [
+      "Poison",
+      "Psychic"
+    ],
+    "form": "Regional",
+    "abilities": {
+      "0": "Quick Draw",
+      "1": "Own Tempo",
+      "H": "Regenerator"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Farfetch'd",
+    "dexNumber": 83,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Inner Focus",
+      "H": "Defiant"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Gengar",
@@ -403,20 +395,9 @@
     "abilities": {
       "0": "Cursed Body"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Gengar",
-    "dexNumber": 94,
-    "types": [
-      "Ghost",
-      "Poison"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Shadow Tag"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Kangaskhan",
@@ -430,32 +411,9 @@
       "1": "Scrappy",
       "H": "Inner Focus"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Kangaskhan",
-    "dexNumber": 115,
-    "types": [
-      "Normal"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Parental Bond"
-    },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Starmie",
-    "dexNumber": 121,
-    "types": [
-      "Water",
-      "Psychic"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Huge Power"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Starmie",
@@ -470,20 +428,26 @@
       "1": "Natural Cure",
       "H": "Analytic"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Mega Pinsir",
-    "dexNumber": 127,
+    "name": "Mr. Mime",
+    "dexNumber": 122,
     "types": [
-      "Bug",
-      "Flying"
+      "Psychic",
+      "Fairy"
     ],
-    "form": "Mega",
+    "form": "Base",
     "abilities": {
-      "0": "Aerilate"
+      "0": "Soundproof",
+      "1": "Filter",
+      "H": "Technician"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Pinsir",
@@ -497,21 +461,9 @@
       "1": "Mold Breaker",
       "H": "Moxie"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Paldean Tauros",
-    "dexNumber": 128,
-    "types": [
-      "Fighting"
-    ],
-    "form": "Regional",
-    "abilities": {
-      "0": "Intimidate",
-      "1": "Anger Point",
-      "H": "Cud Chew"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Tauros",
@@ -525,7 +477,59 @@
       "1": "Anger Point",
       "H": "Sheer Force"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Paldean Tauros",
+    "dexNumber": 128,
+    "types": [
+      "Fighting"
+    ],
+    "form": "Regional",
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Anger Point",
+      "H": "Cud Chew"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "(Blaze) Paldean Tauros",
+    "dexNumber": 128,
+    "types": [
+      "Fighting",
+      "Fire"
+    ],
+    "form": "Regional",
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Anger Point",
+      "H": "Cud Chew"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "(Aqua) Paldean Tauros",
+    "dexNumber": 128,
+    "types": [
+      "Fighting",
+      "Water"
+    ],
+    "form": "Regional",
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Anger Point",
+      "H": "Cud Chew"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Gyarados",
@@ -539,20 +543,9 @@
       "0": "Intimidate",
       "H": "Moxie"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Gyarados",
-    "dexNumber": 130,
-    "types": [
-      "Water",
-      "Dark"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Mold Breaker"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Ditto",
@@ -565,7 +558,9 @@
       "0": "Limber",
       "H": "Imposter"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Vaporeon",
@@ -578,7 +573,9 @@
       "0": "Water Absorb",
       "H": "Hydration"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Jolteon",
@@ -591,7 +588,9 @@
       "0": "Volt Absorb",
       "H": "Quick Feet"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Flareon",
@@ -604,7 +603,9 @@
       "0": "Flash Fire",
       "H": "Guts"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Aerodactyl",
@@ -619,20 +620,9 @@
       "1": "Pressure",
       "H": "Unnerve"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Aerodactyl",
-    "dexNumber": 142,
-    "types": [
-      "Rock",
-      "Flying"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Tough Claws"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Snorlax",
@@ -646,7 +636,9 @@
       "1": "Thick Fat",
       "H": "Gluttony"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Dragonite",
@@ -660,33 +652,9 @@
       "0": "Inner Focus",
       "H": "Multiscale"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Dragonite",
-    "dexNumber": 149,
-    "types": [
-      "Dragon",
-      "Flying"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Multiscale"
-    },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Meganium",
-    "dexNumber": 154,
-    "types": [
-      "Grass",
-      "Fairy"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Mega Sol"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Meganium",
@@ -699,7 +667,24 @@
       "0": "Overgrow",
       "H": "Leaf Guard"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Typhlosion",
+    "dexNumber": 157,
+    "types": [
+      "Fire"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Blaze",
+      "H": "Flash Fire"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hisuian Typhlosion",
@@ -713,20 +698,9 @@
       "0": "Blaze",
       "H": "Frisk"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Typhlosion",
-    "dexNumber": 157,
-    "types": [
-      "Fire"
-    ],
-    "form": "Base",
-    "abilities": {
-      "0": "Blaze",
-      "H": "Flash Fire"
-    },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Feraligatr",
@@ -739,20 +713,9 @@
       "0": "Torrent",
       "H": "Sheer Force"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Feraligatr",
-    "dexNumber": 160,
-    "types": [
-      "Water",
-      "Dragon"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Dragonize"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Ariados",
@@ -767,7 +730,9 @@
       "1": "Insomnia",
       "H": "Sniper"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Ampharos",
@@ -780,20 +745,9 @@
       "0": "Static",
       "H": "Plus"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Ampharos",
-    "dexNumber": 181,
-    "types": [
-      "Electric",
-      "Dragon"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Mold Breaker"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Azumarill",
@@ -808,7 +762,9 @@
       "1": "Huge Power",
       "H": "Sap Sipper"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Politoed",
@@ -822,7 +778,9 @@
       "1": "Damp",
       "H": "Drizzle"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Espeon",
@@ -835,7 +793,9 @@
       "0": "Synchronize",
       "H": "Magic Bounce"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Umbreon",
@@ -848,22 +808,9 @@
       "0": "Synchronize",
       "H": "Inner Focus"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Galarian Slowking",
-    "dexNumber": 199,
-    "types": [
-      "Poison",
-      "Psychic"
-    ],
-    "form": "Regional",
-    "abilities": {
-      "0": "Curious Medicine",
-      "1": "Own Tempo",
-      "H": "Regenerator"
-    },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Slowking",
@@ -878,7 +825,26 @@
       "1": "Own Tempo",
       "H": "Regenerator"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Galarian Slowking",
+    "dexNumber": 199,
+    "types": [
+      "Poison",
+      "Psychic"
+    ],
+    "form": "Regional",
+    "abilities": {
+      "0": "Curious Medicine",
+      "1": "Own Tempo",
+      "H": "Regenerator"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Forretress",
@@ -892,20 +858,9 @@
       "0": "Sturdy",
       "H": "Overcoat"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Steelix",
-    "dexNumber": 208,
-    "types": [
-      "Steel",
-      "Ground"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Sand Force"
-    },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Steelix",
@@ -920,20 +875,26 @@
       "1": "Sturdy",
       "H": "Sheer Force"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Mega Scizor",
-    "dexNumber": 212,
+    "name": "Qwilfish",
+    "dexNumber": 211,
     "types": [
-      "Bug",
-      "Steel"
+      "Water",
+      "Poison"
     ],
-    "form": "Mega",
+    "form": "Base",
     "abilities": {
-      "0": "Technician"
+      "0": "Poison Point",
+      "1": "Swift Swim",
+      "H": "Intimidate"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Scizor",
@@ -948,7 +909,9 @@
       "1": "Technician",
       "H": "Light Metal"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Heracross",
@@ -963,33 +926,9 @@
       "1": "Guts",
       "H": "Moxie"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Heracross",
-    "dexNumber": 214,
-    "types": [
-      "Bug",
-      "Fighting"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Skill Link"
-    },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Skarmory",
-    "dexNumber": 227,
-    "types": [
-      "Steel",
-      "Flying"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Stalwart"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Skarmory",
@@ -1004,7 +943,9 @@
       "1": "Sturdy",
       "H": "Weak Armor"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Houndoom",
@@ -1019,33 +960,9 @@
       "1": "Flash Fire",
       "H": "Unnerve"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Houndoom",
-    "dexNumber": 229,
-    "types": [
-      "Dark",
-      "Fire"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Solar Power"
-    },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Tyranitar",
-    "dexNumber": 248,
-    "types": [
-      "Rock",
-      "Dark"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Sand Stream"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Tyranitar",
@@ -1059,7 +976,56 @@
       "0": "Sand Stream",
       "H": "Unnerve"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Sceptile",
+    "dexNumber": 254,
+    "types": [
+      "Grass"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Overgrow",
+      "H": "Unburden"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Blaziken",
+    "dexNumber": 257,
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Blaze",
+      "H": "Speed Boost"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Swampert",
+    "dexNumber": 260,
+    "types": [
+      "Water",
+      "Ground"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Torrent",
+      "H": "Damp"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Pelipper",
@@ -1074,7 +1040,9 @@
       "1": "Drizzle",
       "H": "Rain Dish"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Gardevoir",
@@ -1089,33 +1057,9 @@
       "1": "Trace",
       "H": "Telepathy"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Gardevoir",
-    "dexNumber": 282,
-    "types": [
-      "Psychic",
-      "Fairy"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Pixilate"
-    },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Sableye",
-    "dexNumber": 302,
-    "types": [
-      "Dark",
-      "Ghost"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Magic Bounce"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Sableye",
@@ -1130,7 +1074,26 @@
       "1": "Stall",
       "H": "Prankster"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mawile",
+    "dexNumber": 303,
+    "types": [
+      "Steel",
+      "Fairy"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Hyper Cutter",
+      "1": "Intimidate",
+      "H": "Sheer Force"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Aggron",
@@ -1145,19 +1108,9 @@
       "1": "Rock Head",
       "H": "Heavy Metal"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Aggron",
-    "dexNumber": 306,
-    "types": [
-      "Steel"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Filter"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Medicham",
@@ -1171,20 +1124,9 @@
       "0": "Pure Power",
       "H": "Telepathy"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Medicham",
-    "dexNumber": 308,
-    "types": [
-      "Fighting",
-      "Psychic"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Pure Power"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Manectric",
@@ -1198,32 +1140,25 @@
       "1": "Lightning Rod",
       "H": "Minus"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Mega Manectric",
-    "dexNumber": 310,
+    "name": "Swalot",
+    "dexNumber": 317,
     "types": [
-      "Electric"
+      "Poison"
     ],
-    "form": "Mega",
+    "form": "Base",
     "abilities": {
-      "0": "Intimidate"
+      "0": "Liquid Ooze",
+      "1": "Sticky Hold",
+      "H": "Gluttony"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Sharpedo",
-    "dexNumber": 319,
-    "types": [
-      "Water",
-      "Dark"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Strong Jaw"
-    },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Sharpedo",
@@ -1237,7 +1172,9 @@
       "0": "Rough Skin",
       "H": "Speed Boost"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Camerupt",
@@ -1252,20 +1189,9 @@
       "1": "Solid Rock",
       "H": "Anger Point"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Camerupt",
-    "dexNumber": 323,
-    "types": [
-      "Fire",
-      "Ground"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Sheer Force"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Torkoal",
@@ -1279,7 +1205,9 @@
       "1": "Drought",
       "H": "Shell Armor"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Altaria",
@@ -1293,20 +1221,9 @@
       "0": "Natural Cure",
       "H": "Cloud Nine"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Altaria",
-    "dexNumber": 334,
-    "types": [
-      "Dragon",
-      "Fairy"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Pixilate"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Milotic",
@@ -1320,7 +1237,9 @@
       "1": "Competitive",
       "H": "Cute Charm"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Castform",
@@ -1332,7 +1251,9 @@
     "abilities": {
       "0": "Forecast"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Banette",
@@ -1346,19 +1267,9 @@
       "1": "Frisk",
       "H": "Cursed Body"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Banette",
-    "dexNumber": 354,
-    "types": [
-      "Ghost"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Prankster"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Chimecho",
@@ -1370,20 +1281,9 @@
     "abilities": {
       "0": "Levitate"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Chimecho",
-    "dexNumber": 358,
-    "types": [
-      "Psychic",
-      "Steel"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Levitate"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Absol",
@@ -1397,19 +1297,9 @@
       "1": "Super Luck",
       "H": "Justified"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Absol",
-    "dexNumber": 359,
-    "types": [
-      "Dark"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Magic Bounce"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Glalie",
@@ -1423,19 +1313,41 @@
       "1": "Ice Body",
       "H": "Moody"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Mega Glalie",
-    "dexNumber": 362,
+    "name": "Salamence",
+    "dexNumber": 373,
     "types": [
-      "Ice"
+      "Dragon",
+      "Flying"
     ],
-    "form": "Mega",
+    "form": "Base",
     "abilities": {
-      "0": "Refrigerate"
+      "0": "Intimidate",
+      "H": "Moxie"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Metagross",
+    "dexNumber": 376,
+    "types": [
+      "Steel",
+      "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Clear Body",
+      "H": "Light Metal"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Torterra",
@@ -1449,7 +1361,9 @@
       "0": "Overgrow",
       "H": "Shell Armor"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Infernape",
@@ -1463,7 +1377,9 @@
       "0": "Blaze",
       "H": "Iron Fist"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Empoleon",
@@ -1477,7 +1393,25 @@
       "0": "Torrent",
       "H": "Competitive"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Staraptor",
+    "dexNumber": 398,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Intimidate",
+      "H": "Reckless"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Luxray",
@@ -1491,7 +1425,9 @@
       "1": "Intimidate",
       "H": "Guts"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Roserade",
@@ -1506,7 +1442,9 @@
       "1": "Poison Point",
       "H": "Technician"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Rampardos",
@@ -1519,7 +1457,9 @@
       "0": "Mold Breaker",
       "H": "Sheer Force"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Bastiodon",
@@ -1533,7 +1473,9 @@
       "0": "Sturdy",
       "H": "Soundproof"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Lopunny",
@@ -1547,20 +1489,9 @@
       "1": "Klutz",
       "H": "Limber"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Lopunny",
-    "dexNumber": 428,
-    "types": [
-      "Normal",
-      "Fighting"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Scrappy"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Spiritomb",
@@ -1574,7 +1505,9 @@
       "0": "Pressure",
       "H": "Infiltrator"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Garchomp",
@@ -1588,20 +1521,9 @@
       "0": "Sand Veil",
       "H": "Rough Skin"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Garchomp",
-    "dexNumber": 445,
-    "types": [
-      "Dragon",
-      "Ground"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Sand Force"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Lucario",
@@ -1616,20 +1538,9 @@
       "1": "Inner Focus",
       "H": "Justified"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Lucario",
-    "dexNumber": 448,
-    "types": [
-      "Fighting",
-      "Steel"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Adaptability"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hippowdon",
@@ -1642,7 +1553,9 @@
       "0": "Sand Stream",
       "H": "Sand Force"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Toxicroak",
@@ -1657,7 +1570,9 @@
       "1": "Dry Skin",
       "H": "Poison Touch"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Abomasnow",
@@ -1671,20 +1586,9 @@
       "0": "Snow Warning",
       "H": "Soundproof"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Abomasnow",
-    "dexNumber": 460,
-    "types": [
-      "Grass",
-      "Ice"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Snow Warning"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Weavile",
@@ -1698,7 +1602,9 @@
       "0": "Pressure",
       "H": "Pickpocket"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Rhyperior",
@@ -1713,7 +1619,9 @@
       "1": "Solid Rock",
       "H": "Reckless"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Leafeon",
@@ -1726,7 +1634,9 @@
       "0": "Leaf Guard",
       "H": "Chlorophyll"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Glaceon",
@@ -1739,7 +1649,9 @@
       "0": "Snow Cloak",
       "H": "Ice Body"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Gliscor",
@@ -1754,7 +1666,9 @@
       "1": "Sand Veil",
       "H": "Poison Heal"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Mamoswine",
@@ -1769,7 +1683,9 @@
       "1": "Snow Cloak",
       "H": "Thick Fat"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Gallade",
@@ -1784,20 +1700,9 @@
       "1": "Sharpness",
       "H": "Justified"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Gallade",
-    "dexNumber": 475,
-    "types": [
-      "Psychic",
-      "Fighting"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Inner Focus"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Froslass",
@@ -1811,20 +1716,9 @@
       "0": "Snow Cloak",
       "H": "Cursed Body"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Froslass",
-    "dexNumber": 478,
-    "types": [
-      "Ice",
-      "Ghost"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Snow Warning"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Rotom",
@@ -1837,7 +1731,84 @@
     "abilities": {
       "0": "Levitate"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Heat Rotom",
+    "dexNumber": 479,
+    "types": [
+      "Electric",
+      "Fire"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Wash Rotom",
+    "dexNumber": 479,
+    "types": [
+      "Electric",
+      "Water"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Frost Rotom",
+    "dexNumber": 479,
+    "types": [
+      "Electric",
+      "Ice"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Fan Rotom",
+    "dexNumber": 479,
+    "types": [
+      "Electric",
+      "Flying"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mow Rotom",
+    "dexNumber": 479,
+    "types": [
+      "Electric",
+      "Grass"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Serperior",
@@ -1850,7 +1821,9 @@
       "0": "Overgrow",
       "H": "Contrary"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Emboar",
@@ -1864,20 +1837,24 @@
       "0": "Blaze",
       "H": "Reckless"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Mega Emboar",
-    "dexNumber": 500,
+    "name": "Samurott",
+    "dexNumber": 503,
     "types": [
-      "Fire",
-      "Fighting"
+      "Water"
     ],
-    "form": "Mega",
+    "form": "Base",
     "abilities": {
-      "0": "Mold Breaker"
+      "0": "Torrent",
+      "H": "Shell Armor"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hisuian Samurott",
@@ -1891,20 +1868,9 @@
       "0": "Torrent",
       "H": "Sharpness"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Samurott",
-    "dexNumber": 503,
-    "types": [
-      "Water"
-    ],
-    "form": "Base",
-    "abilities": {
-      "0": "Torrent",
-      "H": "Shell Armor"
-    },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Watchog",
@@ -1918,7 +1884,9 @@
       "1": "Keen Eye",
       "H": "Analytic"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Liepard",
@@ -1932,7 +1900,9 @@
       "1": "Unburden",
       "H": "Prankster"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Simisage",
@@ -1945,7 +1915,9 @@
       "0": "Gluttony",
       "H": "Overgrow"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Simisear",
@@ -1958,7 +1930,9 @@
       "0": "Gluttony",
       "H": "Blaze"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Simipour",
@@ -1971,7 +1945,25 @@
       "0": "Gluttony",
       "H": "Torrent"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Musharna",
+    "dexNumber": 518,
+    "types": [
+      "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Forewarn",
+      "1": "Synchronize",
+      "H": "Telepathy"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Excadrill",
@@ -1986,20 +1978,9 @@
       "1": "Sand Force",
       "H": "Mold Breaker"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Excadrill",
-    "dexNumber": 530,
-    "types": [
-      "Ground",
-      "Steel"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Piercing Drill"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Audino",
@@ -2013,20 +1994,9 @@
       "1": "Regenerator",
       "H": "Klutz"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Audino",
-    "dexNumber": 531,
-    "types": [
-      "Normal",
-      "Fairy"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Healer"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Conkeldurr",
@@ -2040,7 +2010,26 @@
       "1": "Sheer Force",
       "H": "Iron Fist"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Scolipede",
+    "dexNumber": 545,
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Poison Point",
+      "1": "Swarm",
+      "H": "Speed Boost"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Whimsicott",
@@ -2055,7 +2044,9 @@
       "1": "Infiltrator",
       "H": "Chlorophyll"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Krookodile",
@@ -2070,7 +2061,26 @@
       "1": "Moxie",
       "H": "Anger Point"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Scrafty",
+    "dexNumber": 560,
+    "types": [
+      "Dark",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Shed Skin",
+      "1": "Moxie",
+      "H": "Intimidate"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Cofagrigus",
@@ -2082,7 +2092,9 @@
     "abilities": {
       "0": "Mummy"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Garbodor",
@@ -2096,7 +2108,23 @@
       "1": "Weak Armor",
       "H": "Aftermath"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Zoroark",
+    "dexNumber": 571,
+    "types": [
+      "Dark"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Illusion"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hisuian Zoroark",
@@ -2109,19 +2137,9 @@
     "abilities": {
       "0": "Illusion"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Zoroark",
-    "dexNumber": 571,
-    "types": [
-      "Dark"
-    ],
-    "form": "Base",
-    "abilities": {
-      "0": "Illusion"
-    },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Reuniclus",
@@ -2135,7 +2153,9 @@
       "1": "Magic Guard",
       "H": "Regenerator"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Vanilluxe",
@@ -2149,7 +2169,9 @@
       "1": "Snow Warning",
       "H": "Weak Armor"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Emolga",
@@ -2163,7 +2185,23 @@
       "0": "Static",
       "H": "Motor Drive"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Eelektross",
+    "dexNumber": 604,
+    "types": [
+      "Electric"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Chandelure",
@@ -2178,20 +2216,9 @@
       "1": "Flame Body",
       "H": "Infiltrator"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Chandelure",
-    "dexNumber": 609,
-    "types": [
-      "Ghost",
-      "Fire"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Infiltrator"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Beartic",
@@ -2205,20 +2232,9 @@
       "1": "Slush Rush",
       "H": "Swift Swim"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Galarian Stunfisk",
-    "dexNumber": 618,
-    "types": [
-      "Ground",
-      "Steel"
-    ],
-    "form": "Regional",
-    "abilities": {
-      "0": "Mimicry"
-    },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Stunfisk",
@@ -2233,7 +2249,24 @@
       "1": "Limber",
       "H": "Sand Veil"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Galarian Stunfisk",
+    "dexNumber": 618,
+    "types": [
+      "Ground",
+      "Steel"
+    ],
+    "form": "Regional",
+    "abilities": {
+      "0": "Mimicry"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Golurk",
@@ -2248,20 +2281,9 @@
       "1": "Klutz",
       "H": "No Guard"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Golurk",
-    "dexNumber": 623,
-    "types": [
-      "Ground",
-      "Ghost"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Unseen Fist"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hydreigon",
@@ -2274,7 +2296,9 @@
     "abilities": {
       "0": "Levitate"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Volcarona",
@@ -2288,7 +2312,9 @@
       "0": "Flame Body",
       "H": "Swarm"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Chesnaught",
@@ -2302,20 +2328,9 @@
       "0": "Overgrow",
       "H": "Bulletproof"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Chesnaught",
-    "dexNumber": 652,
-    "types": [
-      "Grass",
-      "Fighting"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Bulletproof"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Delphox",
@@ -2329,20 +2344,9 @@
       "0": "Blaze",
       "H": "Magician"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Delphox",
-    "dexNumber": 655,
-    "types": [
-      "Fire",
-      "Psychic"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Levitate"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Greninja",
@@ -2354,23 +2358,11 @@
     "form": "Base",
     "abilities": {
       "0": "Torrent",
-      "H": "Protean",
-      "S": "Battle Bond"
+      "H": "Protean"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Greninja",
-    "dexNumber": 658,
-    "types": [
-      "Water",
-      "Dark"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Protean"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Diggersby",
@@ -2385,7 +2377,9 @@
       "1": "Cheek Pouch",
       "H": "Huge Power"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Talonflame",
@@ -2399,7 +2393,9 @@
       "0": "Flame Body",
       "H": "Gale Wings"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Vivillon",
@@ -2414,7 +2410,26 @@
       "1": "Compound Eyes",
       "H": "Friend Guard"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Pyroar",
+    "dexNumber": 668,
+    "types": [
+      "Fire",
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Rivalry",
+      "1": "Unnerve",
+      "H": "Moxie"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Floette",
@@ -2427,19 +2442,24 @@
       "0": "Flower Veil",
       "H": "Symbiosis"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Mega Floette",
+    "name": "Eternal Floette",
     "dexNumber": 670,
     "types": [
       "Fairy"
     ],
-    "form": "Mega",
+    "form": "Form",
     "abilities": {
-      "0": "Fairy Aura"
+      "0": "Flower Veil",
+      "H": "Symbiosis"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Florges",
@@ -2452,7 +2472,24 @@
       "0": "Flower Veil",
       "H": "Symbiosis"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Gogoat",
+    "dexNumber": 673,
+    "types": [
+      "Grass"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Sap Sipper",
+      "H": "Grass Pelt"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Pangoro",
@@ -2467,7 +2504,9 @@
       "1": "Mold Breaker",
       "H": "Scrappy"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Furfrou",
@@ -2479,19 +2518,41 @@
     "abilities": {
       "0": "Fur Coat"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Mega Meowstic",
+    "name": "Meowstic-M",
     "dexNumber": 678,
     "types": [
       "Psychic"
     ],
-    "form": "Mega",
+    "form": "Form",
     "abilities": {
-      "0": "Trace"
+      "0": "Keen Eye",
+      "1": "Infiltrator",
+      "H": "Prankster"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Meowstic-F",
+    "dexNumber": 678,
+    "types": [
+      "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Infiltrator",
+      "H": "Competitive"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Meowstic",
@@ -2505,7 +2566,9 @@
       "1": "Infiltrator",
       "H": "Prankster"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Aegislash",
@@ -2518,7 +2581,9 @@
     "abilities": {
       "0": "Stance Change"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Aromatisse",
@@ -2531,7 +2596,9 @@
       "0": "Healer",
       "H": "Aroma Veil"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Slurpuff",
@@ -2544,7 +2611,60 @@
       "0": "Sweet Veil",
       "H": "Unburden"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Malamar",
+    "dexNumber": 687,
+    "types": [
+      "Dark",
+      "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Contrary",
+      "1": "Suction Cups",
+      "H": "Infiltrator"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Barbaracle",
+    "dexNumber": 689,
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Tough Claws",
+      "1": "Sniper",
+      "H": "Pickpocket"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Dragalge",
+    "dexNumber": 691,
+    "types": [
+      "Poison",
+      "Dragon"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Poison Point",
+      "1": "Poison Touch",
+      "H": "Adaptability"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Clawitzer",
@@ -2556,7 +2676,9 @@
     "abilities": {
       "0": "Mega Launcher"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Heliolisk",
@@ -2571,7 +2693,9 @@
       "1": "Sand Veil",
       "H": "Solar Power"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Tyrantrum",
@@ -2585,7 +2709,9 @@
       "0": "Strong Jaw",
       "H": "Rock Head"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Aurorus",
@@ -2599,7 +2725,9 @@
       "0": "Refrigerate",
       "H": "Snow Warning"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Sylveon",
@@ -2612,7 +2740,9 @@
       "0": "Cute Charm",
       "H": "Pixilate"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hawlucha",
@@ -2627,20 +2757,9 @@
       "1": "Unburden",
       "H": "Mold Breaker"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Hawlucha",
-    "dexNumber": 701,
-    "types": [
-      "Fighting",
-      "Flying"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "No Guard"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Dedenne",
@@ -2655,7 +2774,9 @@
       "1": "Pickup",
       "H": "Plus"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Goodra",
@@ -2669,7 +2790,9 @@
       "1": "Hydration",
       "H": "Gooey"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hisuian Goodra",
@@ -2684,7 +2807,9 @@
       "1": "Shell Armor",
       "H": "Gooey"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Klefki",
@@ -2698,7 +2823,9 @@
       "0": "Prankster",
       "H": "Magician"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Trevenant",
@@ -2713,7 +2840,9 @@
       "1": "Frisk",
       "H": "Harvest"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Gourgeist",
@@ -2728,7 +2857,9 @@
       "1": "Frisk",
       "H": "Insomnia"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Avalugg",
@@ -2742,7 +2873,9 @@
       "1": "Ice Body",
       "H": "Sturdy"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hisuian Avalugg",
@@ -2757,7 +2890,9 @@
       "1": "Ice Body",
       "H": "Sturdy"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Noivern",
@@ -2772,7 +2907,9 @@
       "1": "Infiltrator",
       "H": "Telepathy"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Decidueye",
@@ -2786,7 +2923,9 @@
       "0": "Overgrow",
       "H": "Long Reach"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hisuian Decidueye",
@@ -2800,7 +2939,9 @@
       "0": "Overgrow",
       "H": "Scrappy"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Incineroar",
@@ -2814,7 +2955,9 @@
       "0": "Blaze",
       "H": "Intimidate"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Primarina",
@@ -2828,7 +2971,9 @@
       "0": "Torrent",
       "H": "Liquid Voice"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Toucannon",
@@ -2843,7 +2988,9 @@
       "1": "Skill Link",
       "H": "Sheer Force"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Crabominable",
@@ -2858,20 +3005,9 @@
       "1": "Iron Fist",
       "H": "Anger Point"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Crabominable",
-    "dexNumber": 740,
-    "types": [
-      "Fighting",
-      "Ice"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Iron Fist"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Lycanroc",
@@ -2885,7 +3021,9 @@
       "1": "Sand Rush",
       "H": "Steadfast"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Toxapex",
@@ -2900,7 +3038,9 @@
       "1": "Limber",
       "H": "Regenerator"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Mudsdale",
@@ -2914,7 +3054,9 @@
       "1": "Stamina",
       "H": "Inner Focus"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Araquanid",
@@ -2928,7 +3070,9 @@
       "0": "Water Bubble",
       "H": "Water Absorb"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Salazzle",
@@ -2942,7 +3086,9 @@
       "0": "Corrosion",
       "H": "Oblivious"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Tsareena",
@@ -2956,7 +3102,9 @@
       "1": "Queenly Majesty",
       "H": "Sweet Veil"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Oranguru",
@@ -2971,7 +3119,9 @@
       "1": "Telepathy",
       "H": "Symbiosis"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Passimian",
@@ -2984,7 +3134,24 @@
       "0": "Receiver",
       "H": "Defiant"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Golisopod",
+    "dexNumber": 768,
+    "types": [
+      "Bug",
+      "Water"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Emergency Exit"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Mimikyu",
@@ -2997,7 +3164,9 @@
     "abilities": {
       "0": "Disguise"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Drampa",
@@ -3012,20 +3181,9 @@
       "1": "Sap Sipper",
       "H": "Cloud Nine"
     },
-    "championsVerified": true
-  },
-  {
-    "name": "Mega Drampa",
-    "dexNumber": 780,
-    "types": [
-      "Normal",
-      "Dragon"
-    ],
-    "form": "Mega",
-    "abilities": {
-      "0": "Berserk"
-    },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Kommo-o",
@@ -3040,7 +3198,54 @@
       "1": "Soundproof",
       "H": "Overcoat"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Rillaboom",
+    "dexNumber": 812,
+    "types": [
+      "Grass"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Overgrow",
+      "H": "Grassy Surge"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Cinderace",
+    "dexNumber": 815,
+    "types": [
+      "Fire"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Blaze",
+      "H": "Libero"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Inteleon",
+    "dexNumber": 818,
+    "types": [
+      "Water"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Torrent",
+      "H": "Sniper"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Corviknight",
@@ -3055,7 +3260,25 @@
       "1": "Unnerve",
       "H": "Mirror Armor"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Thievul",
+    "dexNumber": 828,
+    "types": [
+      "Dark"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Run Away",
+      "1": "Unburden",
+      "H": "Stakeout"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Flapple",
@@ -3070,7 +3293,9 @@
       "1": "Gluttony",
       "H": "Hustle"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Appletun",
@@ -3085,7 +3310,9 @@
       "1": "Gluttony",
       "H": "Thick Fat"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Sandaconda",
@@ -3099,7 +3326,58 @@
       "1": "Shed Skin",
       "H": "Sand Veil"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Amped Toxtricity",
+    "dexNumber": 849,
+    "types": [
+      "Electric",
+      "Poison"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Punk Rock",
+      "1": "Plus",
+      "H": "Technician"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Low Key Toxtricity",
+    "dexNumber": 849,
+    "types": [
+      "Electric",
+      "Poison"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Punk Rock",
+      "1": "Minus",
+      "H": "Technician"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Grapploct",
+    "dexNumber": 853,
+    "types": [
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Limber",
+      "H": "Technician"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Polteageist",
@@ -3112,7 +3390,9 @@
       "0": "Weak Armor",
       "H": "Cursed Body"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hatterene",
@@ -3127,7 +3407,57 @@
       "1": "Anticipation",
       "H": "Magic Bounce"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Grimmsnarl",
+    "dexNumber": 861,
+    "types": [
+      "Dark",
+      "Fairy"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Prankster",
+      "1": "Frisk",
+      "H": "Pickpocket"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Perrserker",
+    "dexNumber": 863,
+    "types": [
+      "Steel"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Battle Armor",
+      "1": "Tough Claws",
+      "H": "Steely Spirit"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Sirfetch'd",
+    "dexNumber": 865,
+    "types": [
+      "Fighting"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Steadfast",
+      "H": "Scrappy"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Mr. Rime",
@@ -3142,7 +3472,9 @@
       "1": "Screen Cleaner",
       "H": "Ice Body"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Runerigus",
@@ -3155,7 +3487,9 @@
     "abilities": {
       "0": "Wandering Spirit"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Alcremie",
@@ -3168,7 +3502,73 @@
       "0": "Sweet Veil",
       "H": "Aroma Veil"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Falinks",
+    "dexNumber": 870,
+    "types": [
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Battle Armor",
+      "H": "Defiant"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Pincurchin",
+    "dexNumber": 871,
+    "types": [
+      "Electric"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Lightning Rod",
+      "H": "Electric Surge"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Indeedee-M",
+    "dexNumber": 876,
+    "types": [
+      "Psychic",
+      "Normal"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Inner Focus",
+      "1": "Synchronize",
+      "H": "Psychic Surge"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Indeedee-F",
+    "dexNumber": 876,
+    "types": [
+      "Psychic",
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Own Tempo",
+      "1": "Synchronize",
+      "H": "Psychic Surge"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Morpeko",
@@ -3181,7 +3581,9 @@
     "abilities": {
       "0": "Hunger Switch"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Dragapult",
@@ -3196,7 +3598,9 @@
       "1": "Infiltrator",
       "H": "Cursed Body"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Wyrdeer",
@@ -3211,7 +3615,9 @@
       "1": "Frisk",
       "H": "Sap Sipper"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Kleavor",
@@ -3226,7 +3632,43 @@
       "1": "Sheer Force",
       "H": "Sharpness"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Basculegion-M",
+    "dexNumber": 902,
+    "types": [
+      "Water",
+      "Ghost"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Swift Swim",
+      "1": "Adaptability",
+      "H": "Mold Breaker"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Basculegion-F",
+    "dexNumber": 902,
+    "types": [
+      "Water",
+      "Ghost"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Swift Swim",
+      "1": "Adaptability",
+      "H": "Mold Breaker"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Basculegion",
@@ -3241,7 +3683,9 @@
       "1": "Adaptability",
       "H": "Mold Breaker"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Sneasler",
@@ -3256,7 +3700,26 @@
       "1": "Unburden",
       "H": "Poison Touch"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Overqwil",
+    "dexNumber": 904,
+    "types": [
+      "Dark",
+      "Poison"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Poison Point",
+      "1": "Swift Swim",
+      "H": "Intimidate"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Meowscarada",
@@ -3270,7 +3733,9 @@
       "0": "Overgrow",
       "H": "Protean"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Skeledirge",
@@ -3284,7 +3749,9 @@
       "0": "Blaze",
       "H": "Unaware"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Quaquaval",
@@ -3298,7 +3765,26 @@
       "0": "Torrent",
       "H": "Moxie"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Pawmot",
+    "dexNumber": 923,
+    "types": [
+      "Electric",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Volt Absorb",
+      "1": "Natural Cure",
+      "H": "Iron Fist"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Maushold",
@@ -3312,7 +3798,93 @@
       "1": "Cheek Pouch",
       "H": "Technician"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Arboliva",
+    "dexNumber": 930,
+    "types": [
+      "Grass",
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Seed Sower",
+      "H": "Harvest"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Green Plumage Squawkabilly",
+    "dexNumber": 931,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Hustle",
+      "H": "Guts"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Blue Plumage Squawkabilly",
+    "dexNumber": 931,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Hustle",
+      "H": "Guts"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Yellow Plumage Squawkabilly",
+    "dexNumber": 931,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Hustle",
+      "H": "Sheer Force"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "White Plumage Squawkabilly",
+    "dexNumber": 931,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Hustle",
+      "H": "Sheer Force"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Garganacl",
@@ -3326,7 +3898,9 @@
       "1": "Sturdy",
       "H": "Clear Body"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Armarouge",
@@ -3340,7 +3914,9 @@
       "0": "Flash Fire",
       "H": "Weak Armor"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Ceruledge",
@@ -3354,7 +3930,9 @@
       "0": "Flash Fire",
       "H": "Weak Armor"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Bellibolt",
@@ -3368,20 +3946,25 @@
       "1": "Static",
       "H": "Damp"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Mega Scovillain",
-    "dexNumber": 952,
+    "name": "Mabosstiff",
+    "dexNumber": 943,
     "types": [
-      "Grass",
-      "Fire"
+      "Dark"
     ],
-    "form": "Mega",
+    "form": "Base",
     "abilities": {
-      "0": "Spicy Spray"
+      "0": "Intimidate",
+      "1": "Guard Dog",
+      "H": "Stakeout"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Scovillain",
@@ -3396,7 +3979,9 @@
       "1": "Insomnia",
       "H": "Moody"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Espathra",
@@ -3410,7 +3995,9 @@
       "1": "Frisk",
       "H": "Speed Boost"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Tinkaton",
@@ -3425,7 +4012,9 @@
       "1": "Own Tempo",
       "H": "Pickpocket"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Palafin",
@@ -3437,7 +4026,9 @@
     "abilities": {
       "0": "Zero to Hero"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Orthworm",
@@ -3450,7 +4041,9 @@
       "0": "Earth Eater",
       "H": "Sand Veil"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Glimmora",
@@ -3464,20 +4057,41 @@
       "0": "Toxic Debris",
       "H": "Corrosion"
     },
-    "championsVerified": true
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Mega Glimmora",
-    "dexNumber": 970,
+    "name": "Houndstone",
+    "dexNumber": 972,
     "types": [
-      "Rock",
-      "Poison"
+      "Ghost"
     ],
-    "form": "Mega",
+    "form": "Base",
     "abilities": {
-      "0": "Adaptability"
+      "0": "Sand Rush",
+      "H": "Fluffy"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Annihilape",
+    "dexNumber": 979,
+    "types": [
+      "Fighting",
+      "Ghost"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Vital Spirit",
+      "1": "Inner Focus",
+      "H": "Defiant"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Farigiraf",
@@ -3492,7 +4106,9 @@
       "1": "Armor Tail",
       "H": "Sap Sipper"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Kingambit",
@@ -3507,7 +4123,40 @@
       "1": "Supreme Overlord",
       "H": "Pressure"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Baxcalibur",
+    "dexNumber": 998,
+    "types": [
+      "Dragon",
+      "Ice"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Thermal Exchange",
+      "H": "Ice Body"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Gholdengo",
+    "dexNumber": 1000,
+    "types": [
+      "Steel",
+      "Ghost"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Good as Gold"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Sinistcha",
@@ -3521,7 +4170,9 @@
       "0": "Hospitality",
       "H": "Heatproof"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Archaludon",
@@ -3536,7 +4187,9 @@
       "1": "Sturdy",
       "H": "Stalwart"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Hydrapple",
@@ -3551,21 +4204,1127 @@
       "1": "Regenerator",
       "H": "Sticky Hold"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
-    "name": "Metagross",
-    "dexNumber": 376,
+    "name": "Grumpig",
+    "dexNumber": 326,
     "types": [
-      "Steel",
       "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Thick Fat",
+      "1": "Own Tempo",
+      "H": "Gluttony"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Flygon",
+    "dexNumber": 330,
+    "types": [
+      "Ground",
+      "Dragon"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Zangoose",
+    "dexNumber": 335,
+    "types": [
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Immunity",
+      "H": "Toxic Boost"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Seviper",
+    "dexNumber": 336,
+    "types": [
+      "Poison"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Shed Skin",
+      "H": "Infiltrator"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Kecleon",
+    "dexNumber": 352,
+    "types": [
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Color Change",
+      "H": "Protean"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Regirock",
+    "dexNumber": 377,
+    "types": [
+      "Rock"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Clear Body",
+      "H": "Sturdy"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Regice",
+    "dexNumber": 378,
+    "types": [
+      "Ice"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Clear Body",
+      "H": "Ice Body"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Registeel",
+    "dexNumber": 379,
+    "types": [
+      "Steel"
     ],
     "form": "Base",
     "abilities": {
       "0": "Clear Body",
       "H": "Light Metal"
     },
-    "championsVerified": true
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Latias",
+    "dexNumber": 380,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Latios",
+    "dexNumber": 381,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Porygon-Z",
+    "dexNumber": 474,
+    "types": [
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Adaptability",
+      "1": "Download",
+      "H": "Analytic"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Heatran",
+    "dexNumber": 485,
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Flash Fire",
+      "H": "Flame Body"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Regigigas",
+    "dexNumber": 486,
+    "types": [
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Slow Start"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Cryogonal",
+    "dexNumber": 615,
+    "types": [
+      "Ice"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Cobalion",
+    "dexNumber": 638,
+    "types": [
+      "Steel",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Justified"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Terrakion",
+    "dexNumber": 639,
+    "types": [
+      "Rock",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Justified"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Virizion",
+    "dexNumber": 640,
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Justified"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Greninja (Battle Bond)",
+    "dexNumber": 658,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Battle Bond"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Regieleki",
+    "dexNumber": 894,
+    "types": [
+      "Electric"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Transistor"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Regidrago",
+    "dexNumber": 895,
+    "types": [
+      "Dragon"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Dragon's Maw"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Grafaiai",
+    "dexNumber": 945,
+    "types": [
+      "Poison",
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Unburden",
+      "1": "Poison Touch",
+      "H": "Prankster"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Flamigo",
+    "dexNumber": 973,
+    "types": [
+      "Flying",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Scrappy",
+      "1": "Tangled Feet",
+      "H": "Costar"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Dondozo",
+    "dexNumber": 977,
+    "types": [
+      "Water"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Unaware",
+      "1": "Oblivious",
+      "H": "Water Veil"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Curly Tatsugiri",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Commander",
+      "H": "Storm Drain"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Droopy Tatsugiri",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Commander",
+      "H": "Storm Drain"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Stretchy Tatsugiri",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Commander",
+      "H": "Storm Drain"
+    },
+    "megaCapable": true,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Aegislash Blade",
+    "dexNumber": 681,
+    "types": [
+      "Steel",
+      "Ghost"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Stance Change"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Furfrou (Matron Trim)",
+    "dexNumber": 676,
+    "types": [
+      "Normal"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Fur Coat"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Furfrou (Dandy Trim)",
+    "dexNumber": 676,
+    "types": [
+      "Normal"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Fur Coat"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Maushold (Family of Four)",
+    "dexNumber": 925,
+    "types": [
+      "Normal"
+    ],
+    "form": "Form",
+    "abilities": {
+      "0": "Friend Guard",
+      "1": "Cheek Pouch",
+      "H": "Technician"
+    },
+    "megaCapable": false,
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Venusaur",
+    "dexNumber": 3,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Thick Fat"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Charizard X",
+    "dexNumber": 6,
+    "types": [
+      "Fire",
+      "Dragon"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Tough Claws"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Charizard Y",
+    "dexNumber": 6,
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Drought"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Blastoise",
+    "dexNumber": 9,
+    "types": [
+      "Water"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Mega Launcher"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Beedrill",
+    "dexNumber": 15,
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Adaptability"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Pidgeot",
+    "dexNumber": 18,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "No Guard"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Raichu X",
+    "dexNumber": 26,
+    "types": [
+      "Electric"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Electric Surge"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Raichu Y",
+    "dexNumber": 26,
+    "types": [
+      "Electric"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "No Guard"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Clefable",
+    "dexNumber": 36,
+    "types": [
+      "Fairy",
+      "Flying"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Magic Bounce"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Alakazam",
+    "dexNumber": 65,
+    "types": [
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Trace"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Victreebel",
+    "dexNumber": 71,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Innards Out"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Slowbro",
+    "dexNumber": 80,
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Shell Armor"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Gengar",
+    "dexNumber": 94,
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Shadow Tag"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Steelix",
+    "dexNumber": 208,
+    "types": [
+      "Steel",
+      "Ground"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Sand Force"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Kangaskhan",
+    "dexNumber": 115,
+    "types": [
+      "Normal"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Parental Bond"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Starmie",
+    "dexNumber": 121,
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Huge Power"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Scizor",
+    "dexNumber": 212,
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Technician"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Pinsir",
+    "dexNumber": 127,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Aerilate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Gyarados",
+    "dexNumber": 130,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Mold Breaker"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Aerodactyl",
+    "dexNumber": 142,
+    "types": [
+      "Rock",
+      "Flying"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Tough Claws"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Dragonite",
+    "dexNumber": 149,
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Multiscale"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Meganium",
+    "dexNumber": 154,
+    "types": [
+      "Grass",
+      "Fairy"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Mega Sol"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Feraligatr",
+    "dexNumber": 160,
+    "types": [
+      "Water",
+      "Dragon"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Dragonize"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Ampharos",
+    "dexNumber": 181,
+    "types": [
+      "Electric",
+      "Dragon"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Mold Breaker"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Heracross",
+    "dexNumber": 214,
+    "types": [
+      "Bug",
+      "Fighting"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Skill Link"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Skarmory",
+    "dexNumber": 227,
+    "types": [
+      "Steel",
+      "Flying"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Stalwart"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Houndoom",
+    "dexNumber": 229,
+    "types": [
+      "Dark",
+      "Fire"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Solar Power"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Tyranitar",
+    "dexNumber": 248,
+    "types": [
+      "Rock",
+      "Dark"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Sand Stream"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Sceptile",
+    "dexNumber": 254,
+    "types": [
+      "Grass",
+      "Dragon"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Lightning Rod"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Blaziken",
+    "dexNumber": 257,
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Speed Boost"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Swampert",
+    "dexNumber": 260,
+    "types": [
+      "Water",
+      "Ground"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Swift Swim"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Gardevoir",
+    "dexNumber": 282,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Pixilate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Gallade",
+    "dexNumber": 475,
+    "types": [
+      "Psychic",
+      "Fighting"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Inner Focus"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Sableye",
+    "dexNumber": 302,
+    "types": [
+      "Dark",
+      "Ghost"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Magic Bounce"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Mawile",
+    "dexNumber": 303,
+    "types": [
+      "Steel",
+      "Fairy"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Huge Power"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Aggron",
+    "dexNumber": 306,
+    "types": [
+      "Steel"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Filter"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Medicham",
+    "dexNumber": 308,
+    "types": [
+      "Fighting",
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Pure Power"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Manectric",
+    "dexNumber": 310,
+    "types": [
+      "Electric"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Intimidate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Sharpedo",
+    "dexNumber": 319,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Strong Jaw"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Camerupt",
+    "dexNumber": 323,
+    "types": [
+      "Fire",
+      "Ground"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Sheer Force"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Altaria",
+    "dexNumber": 334,
+    "types": [
+      "Dragon",
+      "Fairy"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Pixilate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Banette",
+    "dexNumber": 354,
+    "types": [
+      "Ghost"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Prankster"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Chimecho",
+    "dexNumber": 358,
+    "types": [
+      "Psychic",
+      "Steel"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Absol",
+    "dexNumber": 359,
+    "types": [
+      "Dark"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Magic Bounce"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Absol Z",
+    "dexNumber": 359,
+    "types": [
+      "Dark",
+      "Ghost"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Sharpness"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Glalie",
+    "dexNumber": 362,
+    "types": [
+      "Ice"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Refrigerate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Froslass",
+    "dexNumber": 478,
+    "types": [
+      "Ice",
+      "Ghost"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Snow Warning"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Salamence",
+    "dexNumber": 373,
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Aerilate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   },
   {
     "name": "Mega Metagross",
@@ -3578,6 +5337,547 @@
     "abilities": {
       "0": "Tough Claws"
     },
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Latias",
+    "dexNumber": 380,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Latios",
+    "dexNumber": 381,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Staraptor",
+    "dexNumber": 398,
+    "types": [
+      "Fighting",
+      "Flying"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Contrary"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Lopunny",
+    "dexNumber": 428,
+    "types": [
+      "Normal",
+      "Fighting"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Scrappy"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Garchomp",
+    "dexNumber": 445,
+    "types": [
+      "Dragon",
+      "Ground"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Sand Force"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Garchomp Z",
+    "dexNumber": 445,
+    "types": [
+      "Dragon"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Lucario",
+    "dexNumber": 448,
+    "types": [
+      "Fighting",
+      "Steel"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Adaptability"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Lucario Z",
+    "dexNumber": 448,
+    "types": [
+      "Fighting",
+      "Steel"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Aura Guard"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Abomasnow",
+    "dexNumber": 460,
+    "types": [
+      "Grass",
+      "Ice"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Snow Warning"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Heatran",
+    "dexNumber": 485,
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Water Compaction"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Emboar",
+    "dexNumber": 500,
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Mold Breaker"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Excadrill",
+    "dexNumber": 530,
+    "types": [
+      "Ground",
+      "Steel"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Piercing Drill"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Audino",
+    "dexNumber": 531,
+    "types": [
+      "Normal",
+      "Fairy"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Healer"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Scolipede",
+    "dexNumber": 545,
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Shell Armor"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Scrafty",
+    "dexNumber": 560,
+    "types": [
+      "Dark",
+      "Fighting"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Intimidate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Eelektross",
+    "dexNumber": 604,
+    "types": [
+      "Electric"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Eelevate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Chandelure",
+    "dexNumber": 609,
+    "types": [
+      "Ghost",
+      "Fire"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Infiltrator"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Golurk",
+    "dexNumber": 623,
+    "types": [
+      "Ground",
+      "Ghost"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Unseen Fist"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Chesnaught",
+    "dexNumber": 652,
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Bulletproof"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Delphox",
+    "dexNumber": 655,
+    "types": [
+      "Fire",
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Greninja",
+    "dexNumber": 658,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Protean"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Pyroar",
+    "dexNumber": 668,
+    "types": [
+      "Fire",
+      "Normal"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Fire Mane"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Floette",
+    "dexNumber": 670,
+    "types": [
+      "Fairy"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Fairy Aura"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Meowstic (Male)",
+    "dexNumber": 678,
+    "types": [
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Trace"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Meowstic (Female)",
+    "dexNumber": 678,
+    "types": [
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Trace"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Malamar",
+    "dexNumber": 687,
+    "types": [
+      "Dark",
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Contrary"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Barbaracle",
+    "dexNumber": 689,
+    "types": [
+      "Rock",
+      "Fighting"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Tough Claws"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Dragalge",
+    "dexNumber": 691,
+    "types": [
+      "Poison",
+      "Dragon"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Regenerator"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Hawlucha",
+    "dexNumber": 701,
+    "types": [
+      "Fighting",
+      "Flying"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "No Guard"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Crabominable",
+    "dexNumber": 740,
+    "types": [
+      "Fighting",
+      "Ice"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Iron Fist"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Golisopod",
+    "dexNumber": 768,
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Tough Claws"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Drampa",
+    "dexNumber": 780,
+    "types": [
+      "Normal",
+      "Dragon"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Berserk"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Falinks",
+    "dexNumber": 870,
+    "types": [
+      "Fighting"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Defiant"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Scovillain",
+    "dexNumber": 952,
+    "types": [
+      "Grass",
+      "Fire"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Spicy Spray"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Baxcalibur",
+    "dexNumber": 998,
+    "types": [
+      "Dragon",
+      "Ice"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Thermal Exchange"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Tatsugiri (Curly Form)",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Special Order"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Tatsugiri (Droopy Form)",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Special Order"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Tatsugiri (Stretchy Form)",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Special Order"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
+  },
+  {
+    "name": "Mega Glimmora",
+    "dexNumber": 970,
+    "types": [
+      "Rock",
+      "Poison"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Adaptability"
+    },
+    "championsVerified": true,
+    "source": "Pokémon Showdown Champions M-D data"
   }
 ]

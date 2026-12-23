@@ -27,3 +27,7 @@ The multi-user version needs a Supabase project and a secure backend before real
 5. Add event settings, a draw deadline and a shareable invitation flow.
 
 GitHub Pages hosts the static frontend; it does not provide the database or access control.
+
+## Pokémon Champions Lab
+
+An early browser prototype is available at [pokemon-champions.html](./pokemon-champions.html). It currently includes a six-slot team builder, Champions Stat Point allocation, a basic level-50 damage calculator, and a Speed comparison. The first species list is intentionally limited to example Pokémon; full roster/forms, Champions-specific move pools, and verified item/ability interactions remain to be implemented. Data is saved locally in the browser.

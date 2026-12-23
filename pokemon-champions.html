@@ -38,7 +38,7 @@ async function loadChampionData(){
   $("abilityList").innerHTML=abilityNames.map(x=>'<option value="'+esc(x)+'">').join("");
   $("itemList").innerHTML=itemNames.map(x=>'<option value="'+esc(x)+'">').join("");
   $("dataStatus").textContent="Champions data v"+(DATA_VERSION.version||"unknown")+" · "+DB.length+" Pokémon/forms · "+MOVE_DB.length+" available moves · "+ABILITY_DB.length+" abilities · "+ITEM_DB.length+" items";
-  $("dataStatus").style.color="var(--green)";loadChampionData();
+  $("dataStatus").style.color="var(--green)";renderAll();
  }catch(error){$("dataStatus").textContent="Could not load game data: "+error.message+" · Check that data/champions is deployed."; $("dataStatus").style.color="var(--red)";console.error(error)}
 }
 
@@ -92,5 +92,5 @@ $("clearTeam").onclick=()=>{if(confirm("Clear your saved team?")){team=[];persis
 document.addEventListener("click",e=>{let edit=e.target.dataset.edit,remove=e.target.dataset.remove;if(edit!==undefined)startEditor(Number(edit));if(remove!==undefined){team.splice(Number(remove),1);persist()}});
 document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".tabscreen").forEach(x=>x.classList.toggle("active",x.id===b.dataset.screen));if(b.dataset.screen==="speed")renderSpeed()});
 $("attacker").onchange=()=>{updateMoveSelect();updateMovePowerPreview();$("attackerMega").value="no"};$("attackMove").onchange=updateMovePowerPreview;$("attackerHpPercent").oninput=updateMovePowerPreview;$("calculate").onclick=runCalc;$("speedMod").onchange=renderSpeed;$("benchmark").oninput=renderSpeed;
-renderAll();updateMovePowerPreview();
+renderAll();updateMovePowerPreview();loadChampionData();
 </script></body></html>

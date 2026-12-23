@@ -16,7 +16,7 @@ A browser-based team builder and damage-calculation prototype for Pokémon Champ
 
 ## Data
 
-The bundled Champions dataset currently identifies itself as version 1.1.0 (16 April 2026). It predates the Regulation M-D roster update from 2 December 2026, so the roster, learnsets, moves, abilities, and items need an update before the app can be considered current.
+The bundled dataset is version 1.1.2. Pokémon base stats for matched forms are cross-checked against [Pokémon Database's complete Pokédex](https://pokemondb.net/pokedex/all). Champions-specific roster, learnset, move, ability, and item availability remain separate data and must be checked against the game.
 
 Original data attribution and licensing: see [data/champions/ATTRIBUTION.md](./data/champions/ATTRIBUTION.md).
 

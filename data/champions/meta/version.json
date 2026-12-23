@@ -1,38 +1,31 @@
 {
-  "version": "1.1.2",
+  "version": "1.2.0",
   "lastUpdated": "2026-12-23",
   "gameVersion": "Pokemon Champions",
+  "regulation": "M-D",
+  "format": "Doubles",
   "dataFormat": "JSON",
   "sources": [
-    "Pokemon Showdown (base stats, abilities, types — already updated for Champions)",
-    "Serebii.net Champions pages (move stats, PP, learnsets — scraped April 16 2026)",
-    "Serebii.net Champions updated attacks page (power/accuracy/effect changes)",
-    "Metagross and Mega Metagross roster/stat data cross-checked against current Champions references; learnset sourced from Bulbapedia Champions learnset and Serebii Champions Pokédex.",
-    "Pokémon base stats and forms cross-checked against Pokémon Database's live complete Pokédex and its official data repository (pokemondb/database)."
+    "Pokémon Champions M-D selectable roster and form snapshot: Champions Dex (verified 2026-12-02).",
+    "Pokémon Showdown Champions M-D data, pinned commit afbe26a9c78cc285ce394a07bd4b69607ef8b91b: Pokédex base stats, types, abilities, and M-D Doubles Mega eligibility.",
+    "Champions Dex Mega data cross-check: Mega form stats, types, and abilities."
   ],
   "verification": {
-    "description": "228 of 260 Champions roster forms have base stats sourced/cross-checked against Pokémon Database. Remaining 32 forms are retained from the Champions dataset pending a direct page-level mapping.",
+    "description": "380 entries: 292 normal/alternate forms and 88 Mega forms. Base stats are sourced from the Pokémon Showdown Champions data pinned to the commit recorded below; Champions Stat Point and Alignment formulas are applied by the calculator.",
     "stats": {
-      "pokemon_verified": 260,
-      "pokemon_total": 260,
-      "abilities_verified": 191,
-      "abilities_total": 191,
-      "moves_verified": 900,
-      "moves_in_champions": 494,
-      "moves_total": 900,
-      "learnsets_verified": 260,
-      "learnsets_total": 260,
-      "pokemon_stats_from_pokemondb": 228
+      "pokemon_verified": 380,
+      "pokemon_total": 380,
+      "normal_and_alternate_forms": 292,
+      "mega_forms": 88,
+      "pokemon_stats_from_champions_showdown": 380
     },
-    "moveCorrectionSummary": {
-      "ppChanges": 399,
-      "powerChanges": 12,
-      "accuracyChanges": 2,
-      "notInChampions": 406
-    }
+    "sourceCommit": "afbe26a9c78cc285ce394a07bd4b69607ef8b91b",
+    "moveDataNote": "Move, ability, item and per-Pokémon learnset catalogs remain separate datasets and are not fully refreshed by this roster/stat update."
   },
   "counts": {
-    "pokemon": 260,
+    "pokemon": 380,
+    "normalAndAlternateForms": 292,
+    "megaForms": 88,
     "movesInChampions": 494,
     "movesTotal": 900,
     "abilities": 191,

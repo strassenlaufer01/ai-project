@@ -13,7 +13,7 @@
   },
   {
     "name": "Absolite Z",
-    "description": ""
+    "description": "If held by a Absol, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Absorb Bulb",
@@ -101,7 +101,7 @@
   },
   {
     "name": "Baxcalibrite",
-    "description": ""
+    "description": "If held by a Baxcalibur, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Beast Ball",
@@ -265,7 +265,7 @@
   },
   {
     "name": "Chimechite",
-    "description": ""
+    "description": "If held by a Chimecho, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Chipped Pot",
@@ -329,7 +329,7 @@
   },
   {
     "name": "Crabominite",
-    "description": ""
+    "description": "If held by a Crabominable, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Cracked Pot",
@@ -601,7 +601,7 @@
   },
   {
     "name": "Floettite",
-    "description": "If held by an Eternal Flower Floette, this item allows it to Mega Evolve in battle."
+    "description": "If held by a Eternal Floette, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Flower Sweet",
@@ -677,7 +677,7 @@
   },
   {
     "name": "Garchompite Z",
-    "description": ""
+    "description": "If held by a Garchomp, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Gardevoirite",
@@ -705,7 +705,7 @@
   },
   {
     "name": "Glimmoranite",
-    "description": ""
+    "description": "If held by a Glimmora, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Gold Berry",
@@ -717,11 +717,11 @@
   },
   {
     "name": "Golisopite",
-    "description": ""
+    "description": "If held by a Golisopod, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Golurkite",
-    "description": ""
+    "description": "If held by a Golurk, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Grass Gem",
@@ -805,7 +805,7 @@
   },
   {
     "name": "Heatranite",
-    "description": ""
+    "description": "If held by a Heatran, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Heavy Ball",
@@ -993,7 +993,7 @@
   },
   {
     "name": "Lucarionite Z",
-    "description": ""
+    "description": "If held by a Lucario, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Lucky Punch",
@@ -1109,7 +1109,7 @@
   },
   {
     "name": "Meowsticite",
-    "description": ""
+    "description": "If held by a Meowstic, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Metagrossite",
@@ -1437,11 +1437,11 @@
   },
   {
     "name": "Raichunite X",
-    "description": ""
+    "description": "If held by a Raichu, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Raichunite Y",
-    "description": ""
+    "description": "If held by a Raichu, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Rare Bone",
@@ -1585,7 +1585,7 @@
   },
   {
     "name": "Scovillainite",
-    "description": ""
+    "description": "If held by a Scovillain, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Scraftinite",
@@ -1701,7 +1701,7 @@
   },
   {
     "name": "Staraptite",
-    "description": ""
+    "description": "If held by a Staraptor, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Starf Berry",
@@ -2181,7 +2181,7 @@
   },
   {
     "name": "Tatsugirinite",
-    "description": ""
+    "description": "If held by a Tatsugiri, this item allows it to Mega Evolve in battle."
   },
   {
     "name": "Terrain Extender",

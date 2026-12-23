@@ -3552,5 +3552,32 @@
       "H": "Sticky Hold"
     },
     "championsVerified": true
+  },
+  {
+    "name": "Metagross",
+    "dexNumber": 376,
+    "types": [
+      "Steel",
+      "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Clear Body",
+      "H": "Light Metal"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Mega Metagross",
+    "dexNumber": 376,
+    "types": [
+      "Steel",
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Tough Claws"
+    },
+    "championsVerified": true
   }
 ]

@@ -51670,5 +51670,431 @@
       }
     ],
     "moveCount": 51
+  },
+  "Metagross": {
+    "dexNumber": 376,
+    "form": "Base",
+    "championsVerified": true,
+    "source": "Bulbapedia Champions learnset (cross-checked with Serebii)",
+    "moves": [
+      {
+        "name": "Aerial Ace"
+      },
+      {
+        "name": "Agility"
+      },
+      {
+        "name": "Body Press"
+      },
+      {
+        "name": "Body Slam"
+      },
+      {
+        "name": "Brick Break"
+      },
+      {
+        "name": "Brutal Swing"
+      },
+      {
+        "name": "Bulldoze"
+      },
+      {
+        "name": "Bullet Punch"
+      },
+      {
+        "name": "Cosmic Power"
+      },
+      {
+        "name": "Double-Edge"
+      },
+      {
+        "name": "Earthquake"
+      },
+      {
+        "name": "Endure"
+      },
+      {
+        "name": "Expanding Force"
+      },
+      {
+        "name": "Explosion"
+      },
+      {
+        "name": "Facade"
+      },
+      {
+        "name": "Flash Cannon"
+      },
+      {
+        "name": "Focus Punch"
+      },
+      {
+        "name": "Future Sight"
+      },
+      {
+        "name": "Giga Impact"
+      },
+      {
+        "name": "Grass Knot"
+      },
+      {
+        "name": "Gravity"
+      },
+      {
+        "name": "Gyro Ball"
+      },
+      {
+        "name": "Hammer Arm"
+      },
+      {
+        "name": "Hard Press"
+      },
+      {
+        "name": "Hyper Beam"
+      },
+      {
+        "name": "Ice Punch"
+      },
+      {
+        "name": "Icy Wind"
+      },
+      {
+        "name": "Iron Defense"
+      },
+      {
+        "name": "Iron Head"
+      },
+      {
+        "name": "Light Screen"
+      },
+      {
+        "name": "Magnet Rise"
+      },
+      {
+        "name": "Meteor Beam"
+      },
+      {
+        "name": "Meteor Mash"
+      },
+      {
+        "name": "Mud-Slap"
+      },
+      {
+        "name": "Protect"
+      },
+      {
+        "name": "Psych Up"
+      },
+      {
+        "name": "Psychic"
+      },
+      {
+        "name": "Psychic Fangs"
+      },
+      {
+        "name": "Psychic Noise"
+      },
+      {
+        "name": "Psycho Cut"
+      },
+      {
+        "name": "Psyshock"
+      },
+      {
+        "name": "Rain Dance"
+      },
+      {
+        "name": "Reflect"
+      },
+      {
+        "name": "Rest"
+      },
+      {
+        "name": "Rock Slide"
+      },
+      {
+        "name": "Rock Tomb"
+      },
+      {
+        "name": "Round"
+      },
+      {
+        "name": "Sandstorm"
+      },
+      {
+        "name": "Scary Face"
+      },
+      {
+        "name": "Self-Destruct"
+      },
+      {
+        "name": "Shadow Ball"
+      },
+      {
+        "name": "Shadow Claw"
+      },
+      {
+        "name": "Shadow Punch"
+      },
+      {
+        "name": "Sleep Talk"
+      },
+      {
+        "name": "Sludge Bomb"
+      },
+      {
+        "name": "Snore"
+      },
+      {
+        "name": "Stealth Rock"
+      },
+      {
+        "name": "Steel Beam"
+      },
+      {
+        "name": "Steel Roller"
+      },
+      {
+        "name": "Stomping Tantrum"
+      },
+      {
+        "name": "Stone Edge"
+      },
+      {
+        "name": "Substitute"
+      },
+      {
+        "name": "Sunny Day"
+      },
+      {
+        "name": "Swagger"
+      },
+      {
+        "name": "Thunder Punch"
+      },
+      {
+        "name": "Trailblaze"
+      },
+      {
+        "name": "Trick"
+      },
+      {
+        "name": "Zen Headbutt"
+      }
+    ],
+    "moveCount": 68
+  },
+  "Mega Metagross": {
+    "dexNumber": 376,
+    "form": "Mega",
+    "championsVerified": true,
+    "source": "Same species learnset as Metagross; Mega form changes stats and ability only",
+    "moves": [
+      {
+        "name": "Aerial Ace"
+      },
+      {
+        "name": "Agility"
+      },
+      {
+        "name": "Body Press"
+      },
+      {
+        "name": "Body Slam"
+      },
+      {
+        "name": "Brick Break"
+      },
+      {
+        "name": "Brutal Swing"
+      },
+      {
+        "name": "Bulldoze"
+      },
+      {
+        "name": "Bullet Punch"
+      },
+      {
+        "name": "Cosmic Power"
+      },
+      {
+        "name": "Double-Edge"
+      },
+      {
+        "name": "Earthquake"
+      },
+      {
+        "name": "Endure"
+      },
+      {
+        "name": "Expanding Force"
+      },
+      {
+        "name": "Explosion"
+      },
+      {
+        "name": "Facade"
+      },
+      {
+        "name": "Flash Cannon"
+      },
+      {
+        "name": "Focus Punch"
+      },
+      {
+        "name": "Future Sight"
+      },
+      {
+        "name": "Giga Impact"
+      },
+      {
+        "name": "Grass Knot"
+      },
+      {
+        "name": "Gravity"
+      },
+      {
+        "name": "Gyro Ball"
+      },
+      {
+        "name": "Hammer Arm"
+      },
+      {
+        "name": "Hard Press"
+      },
+      {
+        "name": "Hyper Beam"
+      },
+      {
+        "name": "Ice Punch"
+      },
+      {
+        "name": "Icy Wind"
+      },
+      {
+        "name": "Iron Defense"
+      },
+      {
+        "name": "Iron Head"
+      },
+      {
+        "name": "Light Screen"
+      },
+      {
+        "name": "Magnet Rise"
+      },
+      {
+        "name": "Meteor Beam"
+      },
+      {
+        "name": "Meteor Mash"
+      },
+      {
+        "name": "Mud-Slap"
+      },
+      {
+        "name": "Protect"
+      },
+      {
+        "name": "Psych Up"
+      },
+      {
+        "name": "Psychic"
+      },
+      {
+        "name": "Psychic Fangs"
+      },
+      {
+        "name": "Psychic Noise"
+      },
+      {
+        "name": "Psycho Cut"
+      },
+      {
+        "name": "Psyshock"
+      },
+      {
+        "name": "Rain Dance"
+      },
+      {
+        "name": "Reflect"
+      },
+      {
+        "name": "Rest"
+      },
+      {
+        "name": "Rock Slide"
+      },
+      {
+        "name": "Rock Tomb"
+      },
+      {
+        "name": "Round"
+      },
+      {
+        "name": "Sandstorm"
+      },
+      {
+        "name": "Scary Face"
+      },
+      {
+        "name": "Self-Destruct"
+      },
+      {
+        "name": "Shadow Ball"
+      },
+      {
+        "name": "Shadow Claw"
+      },
+      {
+        "name": "Shadow Punch"
+      },
+      {
+        "name": "Sleep Talk"
+      },
+      {
+        "name": "Sludge Bomb"
+      },
+      {
+        "name": "Snore"
+      },
+      {
+        "name": "Stealth Rock"
+      },
+      {
+        "name": "Steel Beam"
+      },
+      {
+        "name": "Steel Roller"
+      },
+      {
+        "name": "Stomping Tantrum"
+      },
+      {
+        "name": "Stone Edge"
+      },
+      {
+        "name": "Substitute"
+      },
+      {
+        "name": "Sunny Day"
+      },
+      {
+        "name": "Swagger"
+      },
+      {
+        "name": "Thunder Punch"
+      },
+      {
+        "name": "Trailblaze"
+      },
+      {
+        "name": "Trick"
+      },
+      {
+        "name": "Zen Headbutt"
+      }
+    ],
+    "moveCount": 68
   }
 }

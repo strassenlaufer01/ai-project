@@ -1,33 +1,25 @@
-# Secret Santa
+# Pokémon Champions Team Builder
 
-A browser-based Secret Santa organiser, currently in **local prototype** stage.
+A browser-based team builder and damage-calculation prototype for Pokémon Champions VGC Doubles.
 
-## What's in the prototype
+## Open the app
 
-- Add and remove participants.
-- Add mutual "must not draw each other" restrictions.
-- Generate a draw with no self-assignments.
-- Add wishlist items with descriptions and links.
-- Preview a participant's assigned person and that person's wishlist.
-- Edit your own wishlist in the participant preview.
-- Original Tic Tac Toe demo is preserved at [tictactoe.html](./tictactoe.html).
+- [Launch Pokémon Champions Team Builder](./pokemon-champions.html)
 
-## Important: prototype limitations
+## Features
 
-The current version stores everything in the browser's `localStorage`. This is useful for trying the interface, but it does **not** synchronise data between devices or users. The participant preview is not authenticated, and the admin view is not protected. Do not enter real private participant information or share this prototype as a live Secret Santa event yet.
+- Six-Pokémon team builder with moves, abilities, held items, and Stat Point allocation.
+- Champions roster and form data loaded from `data/champions/`.
+- Level 50 damage calculator with weather, terrain, doubles spread modifiers, and HP-dependent move power.
+- Mega Evolution support and speed comparisons.
+- Team data is stored locally in the browser.
 
-## Next implementation step: Supabase
+## Data
 
-The multi-user version needs a Supabase project and a secure backend before real invitations can be issued. Planned implementation:
+The bundled Champions dataset currently identifies itself as version 1.1.0 (16 April 2026). It predates the Regulation M-D roster update from 2 December 2026, so the roster, learnsets, moves, abilities, and items need an update before the app can be considered current.
 
-1. Store events, participants, restrictions, assignments and wishlists in Supabase.
-2. Issue high-entropy participant invitation tokens and a separate admin token; store only token hashes.
-3. Enforce access on the server/database, so a participant can read only their own assignment and the wishlist of the person they drew.
-4. Keep admin-only access to the full draw and all wishlists.
-5. Add event settings, a draw deadline and a shareable invitation flow.
+Original data attribution and licensing: see [data/champions/ATTRIBUTION.md](./data/champions/ATTRIBUTION.md).
 
-GitHub Pages hosts the static frontend; it does not provide the database or access control.
+## Status
 
-## Pokémon Champions Lab
-
-An early browser prototype is available at [pokemon-champions.html](./pokemon-champions.html). It currently includes a six-slot team builder, Champions Stat Point allocation, a basic level-50 damage calculator, and a Speed comparison. The first species list is intentionally limited to example Pokémon; full roster/forms, Champions-specific move pools, and verified item/ability interactions remain to be implemented. Data is saved locally in the browser.
+This is an evolving fan-made prototype. Some battle mechanics and item/ability modifiers are not yet fully implemented. Verify important calculations against the game or a current trusted reference.

@@ -7,3 +7,8 @@ The dataset includes Pokémon roster entries and forms (including Mega Evolution
 Attribution: Pokémon Champions Data — github.com/otterlyclueless/pokemon-champions-data (CC BY 4.0).
 
 Pokémon is a trademark of Nintendo, Game Freak, and The Pokémon Company International. This project is unofficial and is not affiliated with or endorsed by those companies.
+
+
+## Additional manual data corrections
+
+- Metagross and Mega Metagross added to the roster and base-stat dataset (December 23, 2026). Base stats and abilities cross-checked against current Pokémon Champions references. Metagross learnset sourced from [Bulbapedia's Champions learnset](https://bulbapedia.bulbagarden.net/wiki/Metagross_(Pok%C3%A9mon)/Champions_learnset) and cross-checked with the [Serebii Champions Pokédex](https://www.serebii.net/pokedex-champions/metagross/).

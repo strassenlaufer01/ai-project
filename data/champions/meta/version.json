@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "lastUpdated": "2026-12-23",
   "gameVersion": "Pokemon Champions",
   "dataFormat": "JSON",
@@ -7,10 +7,11 @@
     "Pokemon Showdown (base stats, abilities, types — already updated for Champions)",
     "Serebii.net Champions pages (move stats, PP, learnsets — scraped April 16 2026)",
     "Serebii.net Champions updated attacks page (power/accuracy/effect changes)",
-    "Metagross and Mega Metagross roster/stat data cross-checked against current Champions references; learnset sourced from Bulbapedia Champions learnset and Serebii Champions Pokédex."
+    "Metagross and Mega Metagross roster/stat data cross-checked against current Champions references; learnset sourced from Bulbapedia Champions learnset and Serebii Champions Pokédex.",
+    "Pokémon base stats and forms cross-checked against Pokémon Database's live complete Pokédex and its official data repository (pokemondb/database)."
   ],
   "verification": {
-    "description": "Existing dataset verified entries retained; Metagross and Mega Metagross added as verified forms. The Champions-available move pool remains unchanged.",
+    "description": "228 of 260 Champions roster forms have base stats sourced/cross-checked against Pokémon Database. Remaining 32 forms are retained from the Champions dataset pending a direct page-level mapping.",
     "stats": {
       "pokemon_verified": 260,
       "pokemon_total": 260,
@@ -20,7 +21,8 @@
       "moves_in_champions": 494,
       "moves_total": 900,
       "learnsets_verified": 260,
-      "learnsets_total": 260
+      "learnsets_total": 260,
+      "pokemon_stats_from_pokemondb": 228
     },
     "moveCorrectionSummary": {
       "ppChanges": 399,

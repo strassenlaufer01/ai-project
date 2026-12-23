@@ -3352,5 +3352,31 @@
     "spe": 44,
     "total": 540,
     "championsVerified": true
+  },
+  {
+    "name": "Metagross",
+    "dexNumber": 376,
+    "form": "Base",
+    "hp": 80,
+    "atk": 135,
+    "def": 130,
+    "spa": 95,
+    "spd": 90,
+    "spe": 70,
+    "total": 600,
+    "championsVerified": true
+  },
+  {
+    "name": "Mega Metagross",
+    "dexNumber": 376,
+    "form": "Mega",
+    "hp": 80,
+    "atk": 145,
+    "def": 150,
+    "spa": 105,
+    "spd": 110,
+    "spe": 110,
+    "total": 700,
+    "championsVerified": true
   }
 ]

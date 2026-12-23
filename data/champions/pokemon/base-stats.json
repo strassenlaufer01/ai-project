@@ -10,7 +10,8 @@
     "spd": 120,
     "spe": 80,
     "total": 625,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Venusaur",
@@ -23,7 +24,8 @@
     "spd": 100,
     "spe": 80,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Charizard",
@@ -36,7 +38,8 @@
     "spd": 85,
     "spe": 100,
     "total": 534,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Charizard X",
@@ -49,7 +52,8 @@
     "spd": 85,
     "spe": 100,
     "total": 634,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Charizard Y",
@@ -62,7 +66,8 @@
     "spd": 115,
     "spe": 100,
     "total": 634,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Blastoise",
@@ -75,7 +80,8 @@
     "spd": 105,
     "spe": 78,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Blastoise",
@@ -88,7 +94,8 @@
     "spd": 115,
     "spe": 78,
     "total": 630,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Beedrill",
@@ -101,7 +108,8 @@
     "spd": 80,
     "spe": 75,
     "total": 395,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Beedrill",
@@ -114,7 +122,8 @@
     "spd": 80,
     "spe": 145,
     "total": 495,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Pidgeot",
@@ -127,7 +136,8 @@
     "spd": 80,
     "spe": 121,
     "total": 579,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Pidgeot",
@@ -140,7 +150,8 @@
     "spd": 70,
     "spe": 101,
     "total": 479,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Arbok",
@@ -153,7 +164,8 @@
     "spd": 79,
     "spe": 80,
     "total": 448,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Pikachu",
@@ -166,7 +178,8 @@
     "spd": 50,
     "spe": 90,
     "total": 320,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Alolan Raichu",
@@ -179,7 +192,8 @@
     "spd": 85,
     "spe": 110,
     "total": 485,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Raichu",
@@ -192,7 +206,8 @@
     "spd": 80,
     "spe": 110,
     "total": 485,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Clefable",
@@ -205,7 +220,8 @@
     "spd": 90,
     "spe": 60,
     "total": 483,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Clefable",
@@ -231,7 +247,8 @@
     "spd": 100,
     "spe": 109,
     "total": 505,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Ninetales",
@@ -244,7 +261,8 @@
     "spd": 100,
     "spe": 100,
     "total": 505,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Arcanine",
@@ -257,7 +275,8 @@
     "spd": 80,
     "spe": 95,
     "total": 555,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Hisuian Arcanine",
@@ -270,7 +289,8 @@
     "spd": 80,
     "spe": 90,
     "total": 555,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Alakazam",
@@ -283,7 +303,8 @@
     "spd": 95,
     "spe": 120,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Alakazam",
@@ -296,7 +317,8 @@
     "spd": 105,
     "spe": 150,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Machamp",
@@ -309,7 +331,8 @@
     "spd": 85,
     "spe": 55,
     "total": 505,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Victreebel",
@@ -335,7 +358,8 @@
     "spd": 70,
     "spe": 70,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Galarian Slowbro",
@@ -348,7 +372,8 @@
     "spd": 70,
     "spe": 30,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Slowbro",
@@ -361,7 +386,8 @@
     "spd": 80,
     "spe": 30,
     "total": 590,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Slowbro",
@@ -374,7 +400,8 @@
     "spd": 80,
     "spe": 30,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Gengar",
@@ -387,7 +414,8 @@
     "spd": 75,
     "spe": 110,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Gengar",
@@ -400,7 +428,8 @@
     "spd": 95,
     "spe": 130,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Kangaskhan",
@@ -413,7 +442,8 @@
     "spd": 80,
     "spe": 90,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Kangaskhan",
@@ -426,7 +456,8 @@
     "spd": 100,
     "spe": 100,
     "total": 590,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Starmie",
@@ -452,7 +483,8 @@
     "spd": 85,
     "spe": 115,
     "total": 520,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Pinsir",
@@ -465,7 +497,8 @@
     "spd": 90,
     "spe": 105,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Pinsir",
@@ -478,7 +511,8 @@
     "spd": 70,
     "spe": 85,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Paldean Tauros",
@@ -504,7 +538,8 @@
     "spd": 70,
     "spe": 110,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Gyarados",
@@ -517,7 +552,8 @@
     "spd": 100,
     "spe": 81,
     "total": 540,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Gyarados",
@@ -530,7 +566,8 @@
     "spd": 130,
     "spe": 81,
     "total": 640,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Ditto",
@@ -543,7 +580,8 @@
     "spd": 48,
     "spe": 48,
     "total": 288,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Vaporeon",
@@ -556,7 +594,8 @@
     "spd": 95,
     "spe": 65,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Jolteon",
@@ -569,7 +608,8 @@
     "spd": 95,
     "spe": 130,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Flareon",
@@ -582,7 +622,8 @@
     "spd": 110,
     "spe": 65,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Aerodactyl",
@@ -595,7 +636,8 @@
     "spd": 75,
     "spe": 130,
     "total": 515,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Aerodactyl",
@@ -608,7 +650,8 @@
     "spd": 95,
     "spe": 150,
     "total": 615,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Snorlax",
@@ -621,7 +664,8 @@
     "spd": 110,
     "spe": 30,
     "total": 540,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Dragonite",
@@ -634,7 +678,8 @@
     "spd": 100,
     "spe": 80,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Dragonite",
@@ -673,7 +718,8 @@
     "spd": 100,
     "spe": 80,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Hisuian Typhlosion",
@@ -686,7 +732,8 @@
     "spd": 85,
     "spe": 95,
     "total": 534,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Typhlosion",
@@ -699,7 +746,8 @@
     "spd": 85,
     "spe": 100,
     "total": 534,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Feraligatr",
@@ -712,7 +760,8 @@
     "spd": 83,
     "spe": 78,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Feraligatr",
@@ -738,7 +787,8 @@
     "spd": 70,
     "spe": 40,
     "total": 400,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Ampharos",
@@ -751,7 +801,8 @@
     "spd": 90,
     "spe": 55,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Ampharos",
@@ -764,7 +815,8 @@
     "spd": 110,
     "spe": 45,
     "total": 610,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Azumarill",
@@ -777,7 +829,8 @@
     "spd": 80,
     "spe": 50,
     "total": 420,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Politoed",
@@ -790,7 +843,8 @@
     "spd": 100,
     "spe": 70,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Espeon",
@@ -803,7 +857,8 @@
     "spd": 95,
     "spe": 110,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Umbreon",
@@ -816,7 +871,8 @@
     "spd": 130,
     "spe": 65,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Galarian Slowking",
@@ -829,7 +885,8 @@
     "spd": 110,
     "spe": 30,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Slowking",
@@ -842,7 +899,8 @@
     "spd": 110,
     "spe": 30,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Forretress",
@@ -855,7 +913,8 @@
     "spd": 60,
     "spe": 40,
     "total": 465,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Steelix",
@@ -868,7 +927,8 @@
     "spd": 95,
     "spe": 30,
     "total": 610,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Steelix",
@@ -881,7 +941,8 @@
     "spd": 65,
     "spe": 30,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Scizor",
@@ -894,7 +955,8 @@
     "spd": 100,
     "spe": 75,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Scizor",
@@ -907,7 +969,8 @@
     "spd": 80,
     "spe": 65,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Heracross",
@@ -920,7 +983,8 @@
     "spd": 95,
     "spe": 85,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Heracross",
@@ -933,7 +997,8 @@
     "spd": 105,
     "spe": 75,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Skarmory",
@@ -959,7 +1024,8 @@
     "spd": 70,
     "spe": 70,
     "total": 465,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Houndoom",
@@ -972,7 +1038,8 @@
     "spd": 80,
     "spe": 95,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Houndoom",
@@ -985,7 +1052,8 @@
     "spd": 90,
     "spe": 115,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Tyranitar",
@@ -998,7 +1066,8 @@
     "spd": 120,
     "spe": 71,
     "total": 700,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Tyranitar",
@@ -1011,7 +1080,8 @@
     "spd": 100,
     "spe": 61,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Pelipper",
@@ -1024,7 +1094,8 @@
     "spd": 70,
     "spe": 65,
     "total": 440,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Gardevoir",
@@ -1037,7 +1108,8 @@
     "spd": 115,
     "spe": 80,
     "total": 518,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Gardevoir",
@@ -1050,7 +1122,8 @@
     "spd": 135,
     "spe": 100,
     "total": 618,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Sableye",
@@ -1063,7 +1136,8 @@
     "spd": 115,
     "spe": 20,
     "total": 480,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Sableye",
@@ -1076,7 +1150,8 @@
     "spd": 65,
     "spe": 50,
     "total": 380,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Aggron",
@@ -1089,7 +1164,8 @@
     "spd": 60,
     "spe": 50,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Aggron",
@@ -1102,7 +1178,8 @@
     "spd": 80,
     "spe": 50,
     "total": 630,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Medicham",
@@ -1115,7 +1192,8 @@
     "spd": 75,
     "spe": 80,
     "total": 410,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Medicham",
@@ -1128,7 +1206,8 @@
     "spd": 85,
     "spe": 100,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Manectric",
@@ -1141,7 +1220,8 @@
     "spd": 60,
     "spe": 105,
     "total": 475,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Manectric",
@@ -1154,7 +1234,8 @@
     "spd": 80,
     "spe": 135,
     "total": 575,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Sharpedo",
@@ -1167,7 +1248,8 @@
     "spd": 65,
     "spe": 105,
     "total": 560,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Sharpedo",
@@ -1180,7 +1262,8 @@
     "spd": 40,
     "spe": 95,
     "total": 460,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Camerupt",
@@ -1193,7 +1276,8 @@
     "spd": 75,
     "spe": 40,
     "total": 460,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Camerupt",
@@ -1206,7 +1290,8 @@
     "spd": 105,
     "spe": 20,
     "total": 560,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Torkoal",
@@ -1219,7 +1304,8 @@
     "spd": 70,
     "spe": 20,
     "total": 470,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Altaria",
@@ -1232,7 +1318,8 @@
     "spd": 105,
     "spe": 80,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Altaria",
@@ -1245,7 +1332,8 @@
     "spd": 105,
     "spe": 80,
     "total": 590,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Milotic",
@@ -1258,7 +1346,8 @@
     "spd": 125,
     "spe": 81,
     "total": 540,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Castform",
@@ -1271,7 +1360,8 @@
     "spd": 70,
     "spe": 70,
     "total": 420,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Banette",
@@ -1284,7 +1374,8 @@
     "spd": 63,
     "spe": 65,
     "total": 455,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Banette",
@@ -1297,7 +1388,8 @@
     "spd": 83,
     "spe": 75,
     "total": 555,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Chimecho",
@@ -1310,7 +1402,8 @@
     "spd": 90,
     "spe": 65,
     "total": 455,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Chimecho",
@@ -1336,7 +1429,8 @@
     "spd": 60,
     "spe": 75,
     "total": 465,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Absol",
@@ -1349,7 +1443,8 @@
     "spd": 60,
     "spe": 115,
     "total": 565,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Glalie",
@@ -1362,7 +1457,8 @@
     "spd": 80,
     "spe": 80,
     "total": 480,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Glalie",
@@ -1375,7 +1471,8 @@
     "spd": 80,
     "spe": 100,
     "total": 580,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Torterra",
@@ -1388,7 +1485,8 @@
     "spd": 85,
     "spe": 56,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Infernape",
@@ -1401,7 +1499,8 @@
     "spd": 71,
     "spe": 108,
     "total": 534,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Empoleon",
@@ -1414,7 +1513,8 @@
     "spd": 101,
     "spe": 60,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Luxray",
@@ -1427,7 +1527,8 @@
     "spd": 79,
     "spe": 70,
     "total": 523,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Roserade",
@@ -1440,7 +1541,8 @@
     "spd": 105,
     "spe": 90,
     "total": 515,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Rampardos",
@@ -1453,7 +1555,8 @@
     "spd": 50,
     "spe": 58,
     "total": 495,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Bastiodon",
@@ -1466,7 +1569,8 @@
     "spd": 138,
     "spe": 30,
     "total": 495,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Lopunny",
@@ -1479,7 +1583,8 @@
     "spd": 96,
     "spe": 105,
     "total": 480,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Lopunny",
@@ -1492,7 +1597,8 @@
     "spd": 96,
     "spe": 135,
     "total": 580,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Spiritomb",
@@ -1505,7 +1611,8 @@
     "spd": 108,
     "spe": 35,
     "total": 485,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Garchomp",
@@ -1518,7 +1625,8 @@
     "spd": 85,
     "spe": 102,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Garchomp",
@@ -1531,7 +1639,8 @@
     "spd": 95,
     "spe": 92,
     "total": 700,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Lucario",
@@ -1544,7 +1653,8 @@
     "spd": 70,
     "spe": 90,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Lucario",
@@ -1557,7 +1667,8 @@
     "spd": 70,
     "spe": 112,
     "total": 625,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Hippowdon",
@@ -1570,7 +1681,8 @@
     "spd": 72,
     "spe": 47,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Toxicroak",
@@ -1583,7 +1695,8 @@
     "spd": 65,
     "spe": 85,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Abomasnow",
@@ -1596,7 +1709,8 @@
     "spd": 85,
     "spe": 60,
     "total": 494,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Abomasnow",
@@ -1609,7 +1723,8 @@
     "spd": 105,
     "spe": 30,
     "total": 594,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Weavile",
@@ -1622,7 +1737,8 @@
     "spd": 85,
     "spe": 125,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Rhyperior",
@@ -1635,7 +1751,8 @@
     "spd": 55,
     "spe": 40,
     "total": 535,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Leafeon",
@@ -1648,7 +1765,8 @@
     "spd": 65,
     "spe": 95,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Glaceon",
@@ -1661,7 +1779,8 @@
     "spd": 95,
     "spe": 65,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Gliscor",
@@ -1674,7 +1793,8 @@
     "spd": 75,
     "spe": 95,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mamoswine",
@@ -1687,7 +1807,8 @@
     "spd": 60,
     "spe": 80,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Gallade",
@@ -1700,7 +1821,8 @@
     "spd": 115,
     "spe": 80,
     "total": 518,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Gallade",
@@ -1713,7 +1835,8 @@
     "spd": 115,
     "spe": 110,
     "total": 618,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Froslass",
@@ -1726,7 +1849,8 @@
     "spd": 70,
     "spe": 110,
     "total": 480,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Froslass",
@@ -1752,7 +1876,8 @@
     "spd": 77,
     "spe": 91,
     "total": 440,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Serperior",
@@ -1765,7 +1890,8 @@
     "spd": 95,
     "spe": 113,
     "total": 528,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Emboar",
@@ -1778,7 +1904,8 @@
     "spd": 65,
     "spe": 65,
     "total": 528,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Emboar",
@@ -1804,7 +1931,8 @@
     "spd": 65,
     "spe": 85,
     "total": 528,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Samurott",
@@ -1817,7 +1945,8 @@
     "spd": 70,
     "spe": 70,
     "total": 528,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Watchog",
@@ -1830,7 +1959,8 @@
     "spd": 69,
     "spe": 77,
     "total": 420,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Liepard",
@@ -1843,7 +1973,8 @@
     "spd": 50,
     "spe": 106,
     "total": 446,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Simisage",
@@ -1856,7 +1987,8 @@
     "spd": 63,
     "spe": 101,
     "total": 498,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Simisear",
@@ -1869,7 +2001,8 @@
     "spd": 63,
     "spe": 101,
     "total": 498,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Simipour",
@@ -1882,7 +2015,8 @@
     "spd": 63,
     "spe": 101,
     "total": 498,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Excadrill",
@@ -1895,7 +2029,8 @@
     "spd": 65,
     "spe": 88,
     "total": 508,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Excadrill",
@@ -1921,7 +2056,8 @@
     "spd": 86,
     "spe": 50,
     "total": 445,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Audino",
@@ -1934,7 +2070,8 @@
     "spd": 126,
     "spe": 50,
     "total": 545,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Conkeldurr",
@@ -1947,7 +2084,8 @@
     "spd": 65,
     "spe": 45,
     "total": 505,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Whimsicott",
@@ -1960,7 +2098,8 @@
     "spd": 75,
     "spe": 116,
     "total": 480,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Krookodile",
@@ -1973,7 +2112,8 @@
     "spd": 70,
     "spe": 92,
     "total": 519,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Cofagrigus",
@@ -1986,7 +2126,8 @@
     "spd": 105,
     "spe": 30,
     "total": 483,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Garbodor",
@@ -1999,7 +2140,8 @@
     "spd": 82,
     "spe": 75,
     "total": 474,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Hisuian Zoroark",
@@ -2012,7 +2154,8 @@
     "spd": 60,
     "spe": 110,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Zoroark",
@@ -2025,7 +2168,8 @@
     "spd": 60,
     "spe": 105,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Reuniclus",
@@ -2038,7 +2182,8 @@
     "spd": 85,
     "spe": 30,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Vanilluxe",
@@ -2051,7 +2196,8 @@
     "spd": 95,
     "spe": 79,
     "total": 535,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Emolga",
@@ -2064,7 +2210,8 @@
     "spd": 60,
     "spe": 103,
     "total": 428,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Chandelure",
@@ -2077,7 +2224,8 @@
     "spd": 90,
     "spe": 80,
     "total": 520,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Chandelure",
@@ -2103,7 +2251,8 @@
     "spd": 80,
     "spe": 50,
     "total": 505,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Galarian Stunfisk",
@@ -2116,7 +2265,8 @@
     "spd": 84,
     "spe": 32,
     "total": 471,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Stunfisk",
@@ -2129,7 +2279,8 @@
     "spd": 99,
     "spe": 32,
     "total": 471,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Golurk",
@@ -2142,7 +2293,8 @@
     "spd": 80,
     "spe": 55,
     "total": 483,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Golurk",
@@ -2168,7 +2320,8 @@
     "spd": 90,
     "spe": 98,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Volcarona",
@@ -2181,7 +2334,8 @@
     "spd": 105,
     "spe": 100,
     "total": 550,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Chesnaught",
@@ -2194,7 +2348,8 @@
     "spd": 75,
     "spe": 64,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Chesnaught",
@@ -2220,7 +2375,8 @@
     "spd": 100,
     "spe": 104,
     "total": 534,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Delphox",
@@ -2246,7 +2402,8 @@
     "spd": 71,
     "spe": 122,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Greninja",
@@ -2272,7 +2429,8 @@
     "spd": 77,
     "spe": 78,
     "total": 423,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Talonflame",
@@ -2285,7 +2443,8 @@
     "spd": 69,
     "spe": 126,
     "total": 499,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Vivillon",
@@ -2298,7 +2457,8 @@
     "spd": 50,
     "spe": 89,
     "total": 411,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Floette",
@@ -2311,7 +2471,8 @@
     "spd": 98,
     "spe": 52,
     "total": 371,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Floette",
@@ -2337,7 +2498,8 @@
     "spd": 154,
     "spe": 75,
     "total": 552,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Pangoro",
@@ -2350,7 +2512,8 @@
     "spd": 71,
     "spe": 58,
     "total": 495,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Furfrou",
@@ -2363,7 +2526,8 @@
     "spd": 90,
     "spe": 102,
     "total": 472,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Meowstic",
@@ -2415,7 +2579,8 @@
     "spd": 89,
     "spe": 29,
     "total": 462,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Slurpuff",
@@ -2428,7 +2593,8 @@
     "spd": 75,
     "spe": 72,
     "total": 480,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Clawitzer",
@@ -2441,7 +2607,8 @@
     "spd": 89,
     "spe": 59,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Heliolisk",
@@ -2454,7 +2621,8 @@
     "spd": 94,
     "spe": 109,
     "total": 481,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Tyrantrum",
@@ -2467,7 +2635,8 @@
     "spd": 59,
     "spe": 71,
     "total": 521,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Aurorus",
@@ -2480,7 +2649,8 @@
     "spd": 92,
     "spe": 58,
     "total": 521,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Sylveon",
@@ -2493,7 +2663,8 @@
     "spd": 130,
     "spe": 60,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Hawlucha",
@@ -2506,7 +2677,8 @@
     "spd": 63,
     "spe": 118,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Hawlucha",
@@ -2532,7 +2704,8 @@
     "spd": 67,
     "spe": 101,
     "total": 431,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Goodra",
@@ -2545,7 +2718,8 @@
     "spd": 150,
     "spe": 80,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Hisuian Goodra",
@@ -2558,7 +2732,8 @@
     "spd": 150,
     "spe": 60,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Klefki",
@@ -2571,7 +2746,8 @@
     "spd": 87,
     "spe": 75,
     "total": 470,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Trevenant",
@@ -2584,7 +2760,8 @@
     "spd": 82,
     "spe": 56,
     "total": 474,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Gourgeist",
@@ -2610,7 +2787,8 @@
     "spd": 46,
     "spe": 28,
     "total": 514,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Hisuian Avalugg",
@@ -2623,7 +2801,8 @@
     "spd": 36,
     "spe": 38,
     "total": 514,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Noivern",
@@ -2636,7 +2815,8 @@
     "spd": 80,
     "spe": 123,
     "total": 535,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Decidueye",
@@ -2649,7 +2829,8 @@
     "spd": 100,
     "spe": 70,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Hisuian Decidueye",
@@ -2662,7 +2843,8 @@
     "spd": 95,
     "spe": 60,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Incineroar",
@@ -2675,7 +2857,8 @@
     "spd": 90,
     "spe": 60,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Primarina",
@@ -2688,7 +2871,8 @@
     "spd": 116,
     "spe": 60,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Toucannon",
@@ -2701,7 +2885,8 @@
     "spd": 75,
     "spe": 60,
     "total": 485,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Crabominable",
@@ -2714,7 +2899,8 @@
     "spd": 67,
     "spe": 43,
     "total": 478,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Crabominable",
@@ -2753,7 +2939,8 @@
     "spd": 142,
     "spe": 35,
     "total": 495,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mudsdale",
@@ -2766,7 +2953,8 @@
     "spd": 85,
     "spe": 35,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Araquanid",
@@ -2779,7 +2967,8 @@
     "spd": 132,
     "spe": 42,
     "total": 454,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Salazzle",
@@ -2792,7 +2981,8 @@
     "spd": 60,
     "spe": 117,
     "total": 480,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Tsareena",
@@ -2805,7 +2995,8 @@
     "spd": 98,
     "spe": 72,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Oranguru",
@@ -2818,7 +3009,8 @@
     "spd": 110,
     "spe": 60,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Passimian",
@@ -2831,7 +3023,8 @@
     "spd": 60,
     "spe": 80,
     "total": 490,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mimikyu",
@@ -2844,7 +3037,8 @@
     "spd": 105,
     "spe": 96,
     "total": 476,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Drampa",
@@ -2857,7 +3051,8 @@
     "spd": 91,
     "spe": 36,
     "total": 485,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Drampa",
@@ -2883,7 +3078,8 @@
     "spd": 105,
     "spe": 85,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Corviknight",
@@ -2896,7 +3092,8 @@
     "spd": 85,
     "spe": 67,
     "total": 495,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Flapple",
@@ -2909,7 +3106,8 @@
     "spd": 60,
     "spe": 70,
     "total": 485,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Appletun",
@@ -2922,7 +3120,8 @@
     "spd": 80,
     "spe": 30,
     "total": 485,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Sandaconda",
@@ -2935,7 +3134,8 @@
     "spd": 70,
     "spe": 71,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Polteageist",
@@ -2948,7 +3148,8 @@
     "spd": 114,
     "spe": 70,
     "total": 508,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Hatterene",
@@ -2961,7 +3162,8 @@
     "spd": 103,
     "spe": 29,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mr. Rime",
@@ -2974,7 +3176,8 @@
     "spd": 100,
     "spe": 70,
     "total": 520,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Runerigus",
@@ -2987,7 +3190,8 @@
     "spd": 105,
     "spe": 30,
     "total": 483,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Alcremie",
@@ -3000,7 +3204,8 @@
     "spd": 121,
     "spe": 64,
     "total": 495,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Morpeko",
@@ -3026,7 +3231,8 @@
     "spd": 75,
     "spe": 142,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Wyrdeer",
@@ -3039,7 +3245,8 @@
     "spd": 75,
     "spe": 65,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Kleavor",
@@ -3052,7 +3259,8 @@
     "spd": 70,
     "spe": 85,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Basculegion",
@@ -3078,7 +3286,8 @@
     "spd": 80,
     "spe": 120,
     "total": 510,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Meowscarada",
@@ -3091,7 +3300,8 @@
     "spd": 70,
     "spe": 123,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Skeledirge",
@@ -3104,7 +3314,8 @@
     "spd": 75,
     "spe": 66,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Quaquaval",
@@ -3117,7 +3328,8 @@
     "spd": 75,
     "spe": 85,
     "total": 530,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Maushold",
@@ -3143,7 +3355,8 @@
     "spd": 90,
     "spe": 35,
     "total": 500,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Armarouge",
@@ -3156,7 +3369,8 @@
     "spd": 80,
     "spe": 75,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Ceruledge",
@@ -3169,7 +3383,8 @@
     "spd": 100,
     "spe": 85,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Bellibolt",
@@ -3182,7 +3397,8 @@
     "spd": 83,
     "spe": 45,
     "total": 495,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Scovillain",
@@ -3208,7 +3424,8 @@
     "spd": 65,
     "spe": 75,
     "total": 486,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Espathra",
@@ -3221,7 +3438,8 @@
     "spd": 60,
     "spe": 105,
     "total": 481,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Tinkaton",
@@ -3234,7 +3452,8 @@
     "spd": 105,
     "spe": 94,
     "total": 506,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Palafin",
@@ -3260,7 +3479,8 @@
     "spd": 55,
     "spe": 65,
     "total": 480,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Glimmora",
@@ -3273,7 +3493,8 @@
     "spd": 81,
     "spe": 86,
     "total": 525,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Glimmora",
@@ -3299,7 +3520,8 @@
     "spd": 70,
     "spe": 60,
     "total": 520,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Kingambit",
@@ -3312,7 +3534,8 @@
     "spd": 85,
     "spe": 50,
     "total": 550,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Sinistcha",
@@ -3325,7 +3548,8 @@
     "spd": 80,
     "spe": 70,
     "total": 508,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Archaludon",
@@ -3338,7 +3562,8 @@
     "spd": 65,
     "spe": 85,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Hydrapple",
@@ -3351,7 +3576,8 @@
     "spd": 80,
     "spe": 44,
     "total": 540,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Metagross",
@@ -3364,7 +3590,8 @@
     "spd": 90,
     "spe": 70,
     "total": 600,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   },
   {
     "name": "Mega Metagross",
@@ -3377,6 +3604,7 @@
     "spd": 110,
     "spe": 110,
     "total": 700,
-    "championsVerified": true
+    "championsVerified": true,
+    "source": "Pokemon Database (pokemondb.net)"
   }
 ]
